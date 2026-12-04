@@ -1,0 +1,1920 @@
+{
+  "model_version": "v15",
+  "generated_at": "2026-12-04T08:29:00+00:00",
+  "season": 2026,
+  "week": 13,
+  "disclaimer": "For information and entertainment only. Not betting advice.",
+  "method": "power_points = how many points better than an average team, on a neutral field, from the model's team-strength inputs (Elo, recent form, EPA, quarterback). rank_change compares with the start of last week; positive means moved up.",
+  "teams": [
+    {
+      "rank": 1,
+      "team": "BUF",
+      "power_points": 7.863,
+      "record": "10-1",
+      "prev_rank": 1,
+      "rank_change": 0,
+      "points_change": 0.267,
+      "elo": 1709.708,
+      "offense_rank": 2,
+      "defense_rank": 3,
+      "qb": {
+        "name": "J.Allen",
+        "rating": 0.116
+      },
+      "next_game": {
+        "opponent": "NE",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": 7.433,
+        "win_prob": 0.729,
+        "game_id": "2026_13_BUF_NE"
+      },
+      "categories": {
+        "offense": {
+          "rank": 2,
+          "value": 0.12,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 3,
+          "value": -0.073,
+          "rank_change": 1
+        },
+        "passing_offense": {
+          "rank": 8,
+          "value": 0.154,
+          "rank_change": -4
+        },
+        "passing_defense": {
+          "rank": 2,
+          "value": -0.096,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 1,
+          "value": 0.048,
+          "rank_change": 0
+        },
+        "rushing_defense": {
+          "rank": 25,
+          "value": -0.033,
+          "rank_change": 1
+        },
+        "quarterback": {
+          "rank": 4,
+          "value": 0.116,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "team": "KC",
+      "power_points": 7.174,
+      "record": "9-3",
+      "prev_rank": 2,
+      "rank_change": 0,
+      "points_change": -0.252,
+      "elo": 1612.837,
+      "offense_rank": 8,
+      "defense_rank": 6,
+      "qb": {
+        "name": "P.Mahomes",
+        "rating": 0.192
+      },
+      "next_game": null,
+      "categories": {
+        "offense": {
+          "rank": 8,
+          "value": 0.074,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 6,
+          "value": -0.057,
+          "rank_change": 1
+        },
+        "passing_offense": {
+          "rank": 11,
+          "value": 0.112,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 7,
+          "value": -0.023,
+          "rank_change": 4
+        },
+        "rushing_offense": {
+          "rank": 10,
+          "value": -0.013,
+          "rank_change": -4
+        },
+        "rushing_defense": {
+          "rank": 2,
+          "value": -0.126,
+          "rank_change": 0
+        },
+        "quarterback": {
+          "rank": 1,
+          "value": 0.192,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "team": "CIN",
+      "power_points": 5.244,
+      "record": "8-3",
+      "prev_rank": 5,
+      "rank_change": 2,
+      "points_change": 0.39,
+      "elo": 1605.407,
+      "offense_rank": 5,
+      "defense_rank": 22,
+      "qb": {
+        "name": "J.Burrow",
+        "rating": 0.12
+      },
+      "next_game": {
+        "opponent": "CLE",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": 3.447,
+        "win_prob": 0.61,
+        "game_id": "2026_13_CIN_CLE"
+      },
+      "categories": {
+        "offense": {
+          "rank": 5,
+          "value": 0.109,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 22,
+          "value": 0.024,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 10,
+          "value": 0.151,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 19,
+          "value": 0.048,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 9,
+          "value": -0.012,
+          "rank_change": -1
+        },
+        "rushing_defense": {
+          "rank": 26,
+          "value": -0.03,
+          "rank_change": 3
+        },
+        "quarterback": {
+          "rank": 3,
+          "value": 0.12,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "team": "DET",
+      "power_points": 5.223,
+      "record": "8-3",
+      "prev_rank": 3,
+      "rank_change": -1,
+      "points_change": -0.49,
+      "elo": 1615.157,
+      "offense_rank": 6,
+      "defense_rank": 19,
+      "qb": {
+        "name": "J.Goff",
+        "rating": 0.106
+      },
+      "next_game": {
+        "opponent": "ATL",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": 5.553,
+        "win_prob": 0.657,
+        "game_id": "2026_13_DET_ATL"
+      },
+      "categories": {
+        "offense": {
+          "rank": 6,
+          "value": 0.107,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 19,
+          "value": 0.011,
+          "rank_change": -3
+        },
+        "passing_offense": {
+          "rank": 4,
+          "value": 0.183,
+          "rank_change": -2
+        },
+        "passing_defense": {
+          "rank": 14,
+          "value": 0.034,
+          "rank_change": 1
+        },
+        "rushing_offense": {
+          "rank": 7,
+          "value": -0.002,
+          "rank_change": 2
+        },
+        "rushing_defense": {
+          "rank": 24,
+          "value": -0.033,
+          "rank_change": -7
+        },
+        "quarterback": {
+          "rank": 6,
+          "value": 0.106,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "team": "JAX",
+      "power_points": 5.007,
+      "record": "8-3",
+      "prev_rank": 6,
+      "rank_change": 1,
+      "points_change": 0.164,
+      "elo": 1630.576,
+      "offense_rank": 7,
+      "defense_rank": 4,
+      "qb": {
+        "name": "T.Lawrence",
+        "rating": 0.028
+      },
+      "next_game": {
+        "opponent": "CHI",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": -2.545,
+        "win_prob": 0.432,
+        "game_id": "2026_13_JAX_CHI"
+      },
+      "categories": {
+        "offense": {
+          "rank": 7,
+          "value": 0.098,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 4,
+          "value": -0.066,
+          "rank_change": -1
+        },
+        "passing_offense": {
+          "rank": 3,
+          "value": 0.19,
+          "rank_change": 3
+        },
+        "passing_defense": {
+          "rank": 4,
+          "value": -0.042,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 14,
+          "value": -0.05,
+          "rank_change": 2
+        },
+        "rushing_defense": {
+          "rank": 4,
+          "value": -0.121,
+          "rank_change": 2
+        },
+        "quarterback": {
+          "rank": 13,
+          "value": 0.028,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "team": "LA",
+      "power_points": 4.944,
+      "record": "7-5",
+      "prev_rank": 4,
+      "rank_change": -2,
+      "points_change": 0.018,
+      "elo": 1602.313,
+      "offense_rank": 4,
+      "defense_rank": 5,
+      "qb": {
+        "name": "M.Stafford",
+        "rating": 0.078
+      },
+      "next_game": null,
+      "categories": {
+        "offense": {
+          "rank": 4,
+          "value": 0.11,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 5,
+          "value": -0.061,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 9,
+          "value": 0.153,
+          "rank_change": -4
+        },
+        "passing_defense": {
+          "rank": 10,
+          "value": -0.014,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 2,
+          "value": 0.024,
+          "rank_change": 0
+        },
+        "rushing_defense": {
+          "rank": 3,
+          "value": -0.121,
+          "rank_change": 0
+        },
+        "quarterback": {
+          "rank": 7,
+          "value": 0.078,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "team": "MIN",
+      "power_points": 4.282,
+      "record": "8-3",
+      "prev_rank": 8,
+      "rank_change": 1,
+      "points_change": 0.505,
+      "elo": 1603.898,
+      "offense_rank": 26,
+      "defense_rank": 2,
+      "qb": {
+        "name": "K.Cousins",
+        "rating": 0.066
+      },
+      "next_game": {
+        "opponent": "CAR",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": 8.507,
+        "win_prob": 0.766,
+        "game_id": "2026_13_CAR_MIN"
+      },
+      "categories": {
+        "offense": {
+          "rank": 26,
+          "value": -0.073,
+          "rank_change": 2
+        },
+        "defense": {
+          "rank": 2,
+          "value": -0.082,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 28,
+          "value": -0.069,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 3,
+          "value": -0.092,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 20,
+          "value": -0.084,
+          "rank_change": 2
+        },
+        "rushing_defense": {
+          "rank": 7,
+          "value": -0.104,
+          "rank_change": -3
+        },
+        "quarterback": {
+          "rank": 8,
+          "value": 0.066,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "team": "CHI",
+      "power_points": 3.8,
+      "record": "9-2",
+      "prev_rank": 10,
+      "rank_change": 2,
+      "points_change": 0.38,
+      "elo": 1648.394,
+      "offense_rank": 13,
+      "defense_rank": 12,
+      "qb": {
+        "name": "C.Williams",
+        "rating": 0.008
+      },
+      "next_game": {
+        "opponent": "JAX",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": 2.545,
+        "win_prob": 0.568,
+        "game_id": "2026_13_JAX_CHI"
+      },
+      "categories": {
+        "offense": {
+          "rank": 13,
+          "value": 0.032,
+          "rank_change": 2
+        },
+        "defense": {
+          "rank": 12,
+          "value": -0.018,
+          "rank_change": -1
+        },
+        "passing_offense": {
+          "rank": 14,
+          "value": 0.073,
+          "rank_change": 1
+        },
+        "passing_defense": {
+          "rank": 8,
+          "value": -0.019,
+          "rank_change": -1
+        },
+        "rushing_offense": {
+          "rank": 12,
+          "value": -0.031,
+          "rank_change": 1
+        },
+        "rushing_defense": {
+          "rank": 27,
+          "value": -0.029,
+          "rank_change": -7
+        },
+        "quarterback": {
+          "rank": 15,
+          "value": 0.008,
+          "rank_change": 1
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "team": "SF",
+      "power_points": 3.504,
+      "record": "10-1",
+      "prev_rank": 9,
+      "rank_change": 0,
+      "points_change": 0.071,
+      "elo": 1680.808,
+      "offense_rank": 1,
+      "defense_rank": 15,
+      "qb": {
+        "name": "M.Jones",
+        "rating": -0.021
+      },
+      "next_game": {
+        "opponent": "NYG",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": 4.233,
+        "win_prob": 0.677,
+        "game_id": "2026_13_SF_NYG"
+      },
+      "categories": {
+        "offense": {
+          "rank": 1,
+          "value": 0.173,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 15,
+          "value": -0.001,
+          "rank_change": 2
+        },
+        "passing_offense": {
+          "rank": 1,
+          "value": 0.296,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 18,
+          "value": 0.042,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 4,
+          "value": 0.005,
+          "rank_change": 0
+        },
+        "rushing_defense": {
+          "rank": 14,
+          "value": -0.071,
+          "rank_change": 2
+        },
+        "quarterback": {
+          "rank": 20,
+          "value": -0.021,
+          "rank_change": 1
+        }
+      }
+    },
+    {
+      "rank": 10,
+      "team": "DEN",
+      "power_points": 3.301,
+      "record": "8-3",
+      "prev_rank": 7,
+      "rank_change": -3,
+      "points_change": -1.264,
+      "elo": 1613.95,
+      "offense_rank": 15,
+      "defense_rank": 8,
+      "qb": {
+        "name": "B.Nix",
+        "rating": 0.036
+      },
+      "next_game": {
+        "opponent": "MIA",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": 13.932,
+        "win_prob": 0.872,
+        "game_id": "2026_13_MIA_DEN"
+      },
+      "categories": {
+        "offense": {
+          "rank": 15,
+          "value": 0.004,
+          "rank_change": -2
+        },
+        "defense": {
+          "rank": 8,
+          "value": -0.043,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 16,
+          "value": 0.044,
+          "rank_change": -2
+        },
+        "passing_defense": {
+          "rank": 11,
+          "value": -0.006,
+          "rank_change": -5
+        },
+        "rushing_offense": {
+          "rank": 16,
+          "value": -0.069,
+          "rank_change": -2
+        },
+        "rushing_defense": {
+          "rank": 9,
+          "value": -0.095,
+          "rank_change": 2
+        },
+        "quarterback": {
+          "rank": 12,
+          "value": 0.036,
+          "rank_change": -2
+        }
+      }
+    },
+    {
+      "rank": 11,
+      "team": "HOU",
+      "power_points": 2.576,
+      "record": "5-6",
+      "prev_rank": 11,
+      "rank_change": 0,
+      "points_change": 0.283,
+      "elo": 1543.337,
+      "offense_rank": 14,
+      "defense_rank": 7,
+      "qb": {
+        "name": "C.Stroud",
+        "rating": 0.062
+      },
+      "next_game": {
+        "opponent": "PIT",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": -2.335,
+        "win_prob": 0.443,
+        "game_id": "2026_13_HOU_PIT"
+      },
+      "categories": {
+        "offense": {
+          "rank": 14,
+          "value": 0.025,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 7,
+          "value": -0.052,
+          "rank_change": -1
+        },
+        "passing_offense": {
+          "rank": 12,
+          "value": 0.109,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 9,
+          "value": -0.014,
+          "rank_change": -1
+        },
+        "rushing_offense": {
+          "rank": 29,
+          "value": -0.137,
+          "rank_change": 0
+        },
+        "rushing_defense": {
+          "rank": 5,
+          "value": -0.112,
+          "rank_change": 2
+        },
+        "quarterback": {
+          "rank": 9,
+          "value": 0.062,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 12,
+      "team": "PIT",
+      "power_points": 2.539,
+      "record": "7-4",
+      "prev_rank": 12,
+      "rank_change": 0,
+      "points_change": 0.763,
+      "elo": 1575.925,
+      "offense_rank": 20,
+      "defense_rank": 9,
+      "qb": {
+        "name": "M.Rudolph",
+        "rating": -0.031
+      },
+      "next_game": {
+        "opponent": "HOU",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": 2.335,
+        "win_prob": 0.557,
+        "game_id": "2026_13_HOU_PIT"
+      },
+      "categories": {
+        "offense": {
+          "rank": 20,
+          "value": -0.007,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 9,
+          "value": -0.043,
+          "rank_change": 4
+        },
+        "passing_offense": {
+          "rank": 19,
+          "value": 0.004,
+          "rank_change": 2
+        },
+        "passing_defense": {
+          "rank": 6,
+          "value": -0.029,
+          "rank_change": 6
+        },
+        "rushing_offense": {
+          "rank": 8,
+          "value": -0.004,
+          "rank_change": -5
+        },
+        "rushing_defense": {
+          "rank": 10,
+          "value": -0.092,
+          "rank_change": 0
+        },
+        "quarterback": {
+          "rank": 23,
+          "value": -0.031,
+          "rank_change": 2
+        }
+      }
+    },
+    {
+      "rank": 13,
+      "team": "GB",
+      "power_points": 1.383,
+      "record": "6-5",
+      "prev_rank": 13,
+      "rank_change": 0,
+      "points_change": -0.218,
+      "elo": 1529.673,
+      "offense_rank": 10,
+      "defense_rank": 14,
+      "qb": {
+        "name": "J.Love",
+        "rating": 0.127
+      },
+      "next_game": {
+        "opponent": "NO",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": 4.75,
+        "win_prob": 0.661,
+        "game_id": "2026_13_GB_NO"
+      },
+      "categories": {
+        "offense": {
+          "rank": 10,
+          "value": 0.063,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 14,
+          "value": -0.01,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 5,
+          "value": 0.166,
+          "rank_change": -2
+        },
+        "passing_defense": {
+          "rank": 15,
+          "value": 0.035,
+          "rank_change": 2
+        },
+        "rushing_offense": {
+          "rank": 27,
+          "value": -0.121,
+          "rank_change": 1
+        },
+        "rushing_defense": {
+          "rank": 15,
+          "value": -0.067,
+          "rank_change": 0
+        },
+        "quarterback": {
+          "rank": 2,
+          "value": 0.127,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 14,
+      "team": "SEA",
+      "power_points": 1.363,
+      "record": "6-5",
+      "prev_rank": 14,
+      "rank_change": 0,
+      "points_change": -0.15,
+      "elo": 1611.956,
+      "offense_rank": 12,
+      "defense_rank": 1,
+      "qb": {
+        "name": "S.Darnold",
+        "rating": -0.032
+      },
+      "next_game": {
+        "opponent": "DAL",
+        "home_away": "home",
+        "date": "2026-12-07",
+        "predicted_margin": 3.235,
+        "win_prob": 0.661,
+        "game_id": "2026_13_DAL_SEA"
+      },
+      "categories": {
+        "offense": {
+          "rank": 12,
+          "value": 0.048,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 1,
+          "value": -0.131,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 7,
+          "value": 0.157,
+          "rank_change": 1
+        },
+        "passing_defense": {
+          "rank": 1,
+          "value": -0.11,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 22,
+          "value": -0.096,
+          "rank_change": -1
+        },
+        "rushing_defense": {
+          "rank": 1,
+          "value": -0.165,
+          "rank_change": 0
+        },
+        "quarterback": {
+          "rank": 24,
+          "value": -0.032,
+          "rank_change": -1
+        }
+      }
+    },
+    {
+      "rank": 15,
+      "team": "DAL",
+      "power_points": 0.668,
+      "record": "5-7",
+      "prev_rank": 15,
+      "rank_change": 0,
+      "points_change": -0.324,
+      "elo": 1454.803,
+      "offense_rank": 3,
+      "defense_rank": 31,
+      "qb": {
+        "name": "D.Prescott",
+        "rating": 0.114
+      },
+      "next_game": {
+        "opponent": "SEA",
+        "home_away": "away",
+        "date": "2026-12-07",
+        "predicted_margin": -3.235,
+        "win_prob": 0.339,
+        "game_id": "2026_13_DAL_SEA"
+      },
+      "categories": {
+        "offense": {
+          "rank": 3,
+          "value": 0.119,
+          "rank_change": 2
+        },
+        "defense": {
+          "rank": 31,
+          "value": 0.129,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 2,
+          "value": 0.192,
+          "rank_change": 5
+        },
+        "passing_defense": {
+          "rank": 29,
+          "value": 0.202,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 6,
+          "value": -0.001,
+          "rank_change": 1
+        },
+        "rushing_defense": {
+          "rank": 32,
+          "value": 0.017,
+          "rank_change": 0
+        },
+        "quarterback": {
+          "rank": 5,
+          "value": 0.114,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 16,
+      "team": "TB",
+      "power_points": 0.206,
+      "record": "3-8",
+      "prev_rank": 16,
+      "rank_change": 0,
+      "points_change": -0.598,
+      "elo": 1442.851,
+      "offense_rank": 17,
+      "defense_rank": 13,
+      "qb": {
+        "name": "B.Mayfield",
+        "rating": 0.023
+      },
+      "next_game": {
+        "opponent": "LAC",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": 6.433,
+        "win_prob": 0.681,
+        "game_id": "2026_13_LAC_TB"
+      },
+      "categories": {
+        "offense": {
+          "rank": 17,
+          "value": 0.002,
+          "rank_change": 1
+        },
+        "defense": {
+          "rank": 13,
+          "value": -0.014,
+          "rank_change": -3
+        },
+        "passing_offense": {
+          "rank": 22,
+          "value": -0.023,
+          "rank_change": -2
+        },
+        "passing_defense": {
+          "rank": 12,
+          "value": 0.001,
+          "rank_change": -3
+        },
+        "rushing_offense": {
+          "rank": 5,
+          "value": 0.005,
+          "rank_change": 6
+        },
+        "rushing_defense": {
+          "rank": 11,
+          "value": -0.08,
+          "rank_change": -3
+        },
+        "quarterback": {
+          "rank": 14,
+          "value": 0.023,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 17,
+      "team": "WAS",
+      "power_points": -0.483,
+      "record": "5-5-1",
+      "prev_rank": 18,
+      "rank_change": 1,
+      "points_change": 0.414,
+      "elo": 1474.277,
+      "offense_rank": 16,
+      "defense_rank": 26,
+      "qb": {
+        "name": "J.Daniels",
+        "rating": 0.038
+      },
+      "next_game": {
+        "opponent": "TEN",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": 4.412,
+        "win_prob": 0.662,
+        "game_id": "2026_13_WAS_TEN"
+      },
+      "categories": {
+        "offense": {
+          "rank": 16,
+          "value": 0.002,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 26,
+          "value": 0.063,
+          "rank_change": 1
+        },
+        "passing_offense": {
+          "rank": 15,
+          "value": 0.045,
+          "rank_change": 1
+        },
+        "passing_defense": {
+          "rank": 24,
+          "value": 0.098,
+          "rank_change": 3
+        },
+        "rushing_offense": {
+          "rank": 18,
+          "value": -0.071,
+          "rank_change": -1
+        },
+        "rushing_defense": {
+          "rank": 21,
+          "value": -0.045,
+          "rank_change": 1
+        },
+        "quarterback": {
+          "rank": 11,
+          "value": 0.038,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 18,
+      "team": "CLE",
+      "power_points": -0.567,
+      "record": "6-5",
+      "prev_rank": 17,
+      "rank_change": -1,
+      "points_change": -0.653,
+      "elo": 1438.986,
+      "offense_rank": 32,
+      "defense_rank": 10,
+      "qb": {
+        "name": "D.Watson",
+        "rating": 0.042
+      },
+      "next_game": {
+        "opponent": "CIN",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": -3.447,
+        "win_prob": 0.39,
+        "game_id": "2026_13_CIN_CLE"
+      },
+      "categories": {
+        "offense": {
+          "rank": 32,
+          "value": -0.145,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 10,
+          "value": -0.03,
+          "rank_change": 2
+        },
+        "passing_offense": {
+          "rank": 32,
+          "value": -0.146,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 5,
+          "value": -0.036,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 30,
+          "value": -0.154,
+          "rank_change": 0
+        },
+        "rushing_defense": {
+          "rank": 19,
+          "value": -0.046,
+          "rank_change": 4
+        },
+        "quarterback": {
+          "rank": 10,
+          "value": 0.042,
+          "rank_change": 2
+        }
+      }
+    },
+    {
+      "rank": 19,
+      "team": "NYG",
+      "power_points": -1.286,
+      "record": "7-3-1",
+      "prev_rank": 19,
+      "rank_change": 0,
+      "points_change": 0.707,
+      "elo": 1500.489,
+      "offense_rank": 19,
+      "defense_rank": 23,
+      "qb": {
+        "name": "J.McCarthy",
+        "rating": -0.074
+      },
+      "next_game": {
+        "opponent": "SF",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": -4.233,
+        "win_prob": 0.323,
+        "game_id": "2026_13_SF_NYG"
+      },
+      "categories": {
+        "offense": {
+          "rank": 19,
+          "value": -0.006,
+          "rank_change": 1
+        },
+        "defense": {
+          "rank": 23,
+          "value": 0.043,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 17,
+          "value": 0.042,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 23,
+          "value": 0.078,
+          "rank_change": -2
+        },
+        "rushing_offense": {
+          "rank": 21,
+          "value": -0.088,
+          "rank_change": 2
+        },
+        "rushing_defense": {
+          "rank": 30,
+          "value": 0.002,
+          "rank_change": 1
+        },
+        "quarterback": {
+          "rank": 27,
+          "value": -0.074,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 20,
+      "team": "CAR",
+      "power_points": -1.368,
+      "record": "6-5",
+      "prev_rank": 21,
+      "rank_change": 1,
+      "points_change": 1.343,
+      "elo": 1488.182,
+      "offense_rank": 21,
+      "defense_rank": 27,
+      "qb": {
+        "name": "B.Young",
+        "rating": -0.094
+      },
+      "next_game": {
+        "opponent": "MIN",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": -8.507,
+        "win_prob": 0.234,
+        "game_id": "2026_13_CAR_MIN"
+      },
+      "categories": {
+        "offense": {
+          "rank": 21,
+          "value": -0.028,
+          "rank_change": 1
+        },
+        "defense": {
+          "rank": 27,
+          "value": 0.081,
+          "rank_change": -1
+        },
+        "passing_offense": {
+          "rank": 21,
+          "value": -0.017,
+          "rank_change": 3
+        },
+        "passing_defense": {
+          "rank": 27,
+          "value": 0.125,
+          "rank_change": -1
+        },
+        "rushing_offense": {
+          "rank": 15,
+          "value": -0.056,
+          "rank_change": 3
+        },
+        "rushing_defense": {
+          "rank": 31,
+          "value": 0.009,
+          "rank_change": -4
+        },
+        "quarterback": {
+          "rank": 29,
+          "value": -0.094,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 21,
+      "team": "NE",
+      "power_points": -1.581,
+      "record": "6-5",
+      "prev_rank": 23,
+      "rank_change": 2,
+      "points_change": 1.963,
+      "elo": 1544.109,
+      "offense_rank": 9,
+      "defense_rank": 16,
+      "qb": {
+        "name": "T.DeVito",
+        "rating": -0.137
+      },
+      "next_game": {
+        "opponent": "BUF",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": -7.433,
+        "win_prob": 0.271,
+        "game_id": "2026_13_BUF_NE"
+      },
+      "categories": {
+        "offense": {
+          "rank": 9,
+          "value": 0.067,
+          "rank_change": 1
+        },
+        "defense": {
+          "rank": 16,
+          "value": 0.008,
+          "rank_change": 5
+        },
+        "passing_offense": {
+          "rank": 6,
+          "value": 0.164,
+          "rank_change": 3
+        },
+        "passing_defense": {
+          "rank": 20,
+          "value": 0.054,
+          "rank_change": 3
+        },
+        "rushing_offense": {
+          "rank": 17,
+          "value": -0.07,
+          "rank_change": 2
+        },
+        "rushing_defense": {
+          "rank": 12,
+          "value": -0.077,
+          "rank_change": 1
+        },
+        "quarterback": {
+          "rank": 31,
+          "value": -0.137,
+          "rank_change": 1
+        }
+      }
+    },
+    {
+      "rank": 22,
+      "team": "PHI",
+      "power_points": -2.693,
+      "record": "4-7",
+      "prev_rank": 24,
+      "rank_change": 2,
+      "points_change": 0.979,
+      "elo": 1421.945,
+      "offense_rank": 18,
+      "defense_rank": 11,
+      "qb": {
+        "name": "J.Milton",
+        "rating": 0.008
+      },
+      "next_game": {
+        "opponent": "ARI",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": 1.379,
+        "win_prob": 0.524,
+        "game_id": "2026_13_PHI_ARI"
+      },
+      "categories": {
+        "offense": {
+          "rank": 18,
+          "value": -0.002,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 11,
+          "value": -0.019,
+          "rank_change": -2
+        },
+        "passing_offense": {
+          "rank": 18,
+          "value": 0.035,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 16,
+          "value": 0.038,
+          "rank_change": -3
+        },
+        "rushing_offense": {
+          "rank": 19,
+          "value": -0.072,
+          "rank_change": -7
+        },
+        "rushing_defense": {
+          "rank": 6,
+          "value": -0.11,
+          "rank_change": -1
+        },
+        "quarterback": {
+          "rank": 16,
+          "value": 0.008,
+          "rank_change": 4
+        }
+      }
+    },
+    {
+      "rank": 23,
+      "team": "ATL",
+      "power_points": -2.968,
+      "record": "3-8",
+      "prev_rank": 20,
+      "rank_change": -3,
+      "points_change": -0.944,
+      "elo": 1406.662,
+      "offense_rank": 22,
+      "defense_rank": 21,
+      "qb": {
+        "name": "M.Penix",
+        "rating": -0.014
+      },
+      "next_game": {
+        "opponent": "DET",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": -5.553,
+        "win_prob": 0.343,
+        "game_id": "2026_13_DET_ATL"
+      },
+      "categories": {
+        "offense": {
+          "rank": 22,
+          "value": -0.042,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 21,
+          "value": 0.022,
+          "rank_change": -1
+        },
+        "passing_offense": {
+          "rank": 29,
+          "value": -0.069,
+          "rank_change": -3
+        },
+        "passing_defense": {
+          "rank": 13,
+          "value": 0.02,
+          "rank_change": 1
+        },
+        "rushing_offense": {
+          "rank": 13,
+          "value": -0.044,
+          "rank_change": 2
+        },
+        "rushing_defense": {
+          "rank": 17,
+          "value": -0.061,
+          "rank_change": -3
+        },
+        "quarterback": {
+          "rank": 18,
+          "value": -0.014,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 24,
+      "team": "NYJ",
+      "power_points": -3.353,
+      "record": "4-8",
+      "prev_rank": 27,
+      "rank_change": 3,
+      "points_change": 0.961,
+      "elo": 1372.587,
+      "offense_rank": 29,
+      "defense_rank": 29,
+      "qb": {
+        "name": "G.Smith",
+        "rating": -0.028
+      },
+      "next_game": null,
+      "categories": {
+        "offense": {
+          "rank": 29,
+          "value": -0.086,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 29,
+          "value": 0.106,
+          "rank_change": 1
+        },
+        "passing_offense": {
+          "rank": 30,
+          "value": -0.073,
+          "rank_change": -1
+        },
+        "passing_defense": {
+          "rank": 30,
+          "value": 0.22,
+          "rank_change": 1
+        },
+        "rushing_offense": {
+          "rank": 25,
+          "value": -0.114,
+          "rank_change": -1
+        },
+        "rushing_defense": {
+          "rank": 23,
+          "value": -0.042,
+          "rank_change": 2
+        },
+        "quarterback": {
+          "rank": 22,
+          "value": -0.028,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 25,
+      "team": "BAL",
+      "power_points": -3.689,
+      "record": "4-8",
+      "prev_rank": 22,
+      "rank_change": -3,
+      "points_change": -0.329,
+      "elo": 1435.275,
+      "offense_rank": 11,
+      "defense_rank": 18,
+      "qb": {
+        "name": "J.Brissett",
+        "rating": -0.043
+      },
+      "next_game": null,
+      "categories": {
+        "offense": {
+          "rank": 11,
+          "value": 0.059,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 18,
+          "value": 0.011,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 13,
+          "value": 0.099,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 21,
+          "value": 0.062,
+          "rank_change": -1
+        },
+        "rushing_offense": {
+          "rank": 3,
+          "value": 0.012,
+          "rank_change": 2
+        },
+        "rushing_defense": {
+          "rank": 8,
+          "value": -0.098,
+          "rank_change": 1
+        },
+        "quarterback": {
+          "rank": 25,
+          "value": -0.043,
+          "rank_change": 1
+        }
+      }
+    },
+    {
+      "rank": 26,
+      "team": "LV",
+      "power_points": -3.962,
+      "record": "5-7",
+      "prev_rank": 29,
+      "rank_change": 3,
+      "points_change": 0.705,
+      "elo": 1404.36,
+      "offense_rank": 31,
+      "defense_rank": 28,
+      "qb": {
+        "name": "F.Mendoza",
+        "rating": -0.024
+      },
+      "next_game": null,
+      "categories": {
+        "offense": {
+          "rank": 31,
+          "value": -0.108,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 28,
+          "value": 0.086,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 24,
+          "value": -0.051,
+          "rank_change": 3
+        },
+        "passing_defense": {
+          "rank": 28,
+          "value": 0.177,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 32,
+          "value": -0.179,
+          "rank_change": 0
+        },
+        "rushing_defense": {
+          "rank": 18,
+          "value": -0.048,
+          "rank_change": 6
+        },
+        "quarterback": {
+          "rank": 21,
+          "value": -0.024,
+          "rank_change": 3
+        }
+      }
+    },
+    {
+      "rank": 27,
+      "team": "NO",
+      "power_points": -4.529,
+      "record": "3-8",
+      "prev_rank": 26,
+      "rank_change": -1,
+      "points_change": -0.331,
+      "elo": 1385.196,
+      "offense_rank": 24,
+      "defense_rank": 20,
+      "qb": {
+        "name": "T.Shough",
+        "rating": -0.019
+      },
+      "next_game": {
+        "opponent": "GB",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": -4.75,
+        "win_prob": 0.339,
+        "game_id": "2026_13_GB_NO"
+      },
+      "categories": {
+        "offense": {
+          "rank": 24,
+          "value": -0.064,
+          "rank_change": 1
+        },
+        "defense": {
+          "rank": 20,
+          "value": 0.016,
+          "rank_change": -1
+        },
+        "passing_offense": {
+          "rank": 20,
+          "value": -0.003,
+          "rank_change": -1
+        },
+        "passing_defense": {
+          "rank": 22,
+          "value": 0.077,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 31,
+          "value": -0.175,
+          "rank_change": 0
+        },
+        "rushing_defense": {
+          "rank": 13,
+          "value": -0.075,
+          "rank_change": -1
+        },
+        "quarterback": {
+          "rank": 19,
+          "value": -0.019,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 28,
+      "team": "IND",
+      "power_points": -5.166,
+      "record": "3-9",
+      "prev_rank": 28,
+      "rank_change": 0,
+      "points_change": -0.579,
+      "elo": 1364.927,
+      "offense_rank": 23,
+      "defense_rank": 25,
+      "qb": {
+        "name": "A.Richardson",
+        "rating": -0.087
+      },
+      "next_game": null,
+      "categories": {
+        "offense": {
+          "rank": 23,
+          "value": -0.047,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 25,
+          "value": 0.052,
+          "rank_change": -1
+        },
+        "passing_offense": {
+          "rank": 27,
+          "value": -0.068,
+          "rank_change": 3
+        },
+        "passing_defense": {
+          "rank": 25,
+          "value": 0.104,
+          "rank_change": -1
+        },
+        "rushing_offense": {
+          "rank": 11,
+          "value": -0.026,
+          "rank_change": -1
+        },
+        "rushing_defense": {
+          "rank": 28,
+          "value": -0.014,
+          "rank_change": 0
+        },
+        "quarterback": {
+          "rank": 28,
+          "value": -0.087,
+          "rank_change": 0
+        }
+      }
+    },
+    {
+      "rank": 29,
+      "team": "ARI",
+      "power_points": -5.722,
+      "record": "3-9",
+      "prev_rank": 30,
+      "rank_change": 1,
+      "points_change": -0.547,
+      "elo": 1336.251,
+      "offense_rank": 28,
+      "defense_rank": 30,
+      "qb": {
+        "name": "J.Johnson",
+        "rating": -0.008
+      },
+      "next_game": {
+        "opponent": "PHI",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": -1.379,
+        "win_prob": 0.476,
+        "game_id": "2026_13_PHI_ARI"
+      },
+      "categories": {
+        "offense": {
+          "rank": 28,
+          "value": -0.083,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 30,
+          "value": 0.116,
+          "rank_change": -1
+        },
+        "passing_offense": {
+          "rank": 31,
+          "value": -0.083,
+          "rank_change": -6
+        },
+        "passing_defense": {
+          "rank": 31,
+          "value": 0.232,
+          "rank_change": -1
+        },
+        "rushing_offense": {
+          "rank": 28,
+          "value": -0.123,
+          "rank_change": -1
+        },
+        "rushing_defense": {
+          "rank": 20,
+          "value": -0.046,
+          "rank_change": 1
+        },
+        "quarterback": {
+          "rank": 17,
+          "value": -0.008,
+          "rank_change": -2
+        }
+      }
+    },
+    {
+      "rank": 30,
+      "team": "LAC",
+      "power_points": -6.051,
+      "record": "1-10",
+      "prev_rank": 25,
+      "rank_change": -5,
+      "points_change": -1.876,
+      "elo": 1355.24,
+      "offense_rank": 27,
+      "defense_rank": 17,
+      "qb": {
+        "name": "D.Uiagalelei",
+        "rating": -0.058
+      },
+      "next_game": {
+        "opponent": "TB",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": -6.433,
+        "win_prob": 0.319,
+        "game_id": "2026_13_LAC_TB"
+      },
+      "categories": {
+        "offense": {
+          "rank": 27,
+          "value": -0.077,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 17,
+          "value": 0.009,
+          "rank_change": -2
+        },
+        "passing_offense": {
+          "rank": 25,
+          "value": -0.053,
+          "rank_change": -3
+        },
+        "passing_defense": {
+          "rank": 17,
+          "value": 0.039,
+          "rank_change": -1
+        },
+        "rushing_offense": {
+          "rank": 26,
+          "value": -0.121,
+          "rank_change": 0
+        },
+        "rushing_defense": {
+          "rank": 22,
+          "value": -0.043,
+          "rank_change": -4
+        },
+        "quarterback": {
+          "rank": 26,
+          "value": -0.058,
+          "rank_change": -9
+        }
+      }
+    },
+    {
+      "rank": 31,
+      "team": "MIA",
+      "power_points": -7.457,
+      "record": "1-10",
+      "prev_rank": 31,
+      "rank_change": 0,
+      "points_change": -0.946,
+      "elo": 1320.06,
+      "offense_rank": 25,
+      "defense_rank": 24,
+      "qb": {
+        "name": "K.McCord",
+        "rating": -0.139
+      },
+      "next_game": {
+        "opponent": "DEN",
+        "home_away": "away",
+        "date": "2026-12-06",
+        "predicted_margin": -13.932,
+        "win_prob": 0.128,
+        "game_id": "2026_13_MIA_DEN"
+      },
+      "categories": {
+        "offense": {
+          "rank": 25,
+          "value": -0.067,
+          "rank_change": -1
+        },
+        "defense": {
+          "rank": 24,
+          "value": 0.044,
+          "rank_change": 1
+        },
+        "passing_offense": {
+          "rank": 23,
+          "value": -0.049,
+          "rank_change": 0
+        },
+        "passing_defense": {
+          "rank": 26,
+          "value": 0.124,
+          "rank_change": -1
+        },
+        "rushing_offense": {
+          "rank": 23,
+          "value": -0.1,
+          "rank_change": -3
+        },
+        "rushing_defense": {
+          "rank": 16,
+          "value": -0.063,
+          "rank_change": 3
+        },
+        "quarterback": {
+          "rank": 32,
+          "value": -0.139,
+          "rank_change": -2
+        }
+      }
+    },
+    {
+      "rank": 32,
+      "team": "TEN",
+      "power_points": -8.202,
+      "record": "1-10",
+      "prev_rank": 32,
+      "rank_change": 0,
+      "points_change": -0.414,
+      "elo": 1277.886,
+      "offense_rank": 30,
+      "defense_rank": 32,
+      "qb": {
+        "name": "C.Ward",
+        "rating": -0.13
+      },
+      "next_game": {
+        "opponent": "WAS",
+        "home_away": "home",
+        "date": "2026-12-06",
+        "predicted_margin": -4.412,
+        "win_prob": 0.338,
+        "game_id": "2026_13_WAS_TEN"
+      },
+      "categories": {
+        "offense": {
+          "rank": 30,
+          "value": -0.087,
+          "rank_change": 0
+        },
+        "defense": {
+          "rank": 32,
+          "value": 0.165,
+          "rank_change": 0
+        },
+        "passing_offense": {
+          "rank": 26,
+          "value": -0.063,
+          "rank_change": 5
+        },
+        "passing_defense": {
+          "rank": 32,
+          "value": 0.258,
+          "rank_change": 0
+        },
+        "rushing_offense": {
+          "rank": 24,
+          "value": -0.112,
+          "rank_change": 1
+        },
+        "rushing_defense": {
+          "rank": 29,
+          "value": 0.001,
+          "rank_change": 1
+        },
+        "quarterback": {
+          "rank": 30,
+          "value": -0.13,
+          "rank_change": 1
+        }
+      }
+    }
+  ]
+}
