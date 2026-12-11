@@ -1,0 +1,1442 @@
+{
+  "model_version": "v15",
+  "generated_at": "2026-12-11T06:56:27+00:00",
+  "season": 2026,
+  "week": 14,
+  "market_lines": true,
+  "disclaimer": "Records describe what has already happened over small samples. They do not predict results.",
+  "teams": [
+    {
+      "team": "ARI",
+      "name": "Arizona Cardinals",
+      "games": 13,
+      "record": "4-9",
+      "ppg_for": 19.0,
+      "ppg_against": 29.846,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "5-8",
+      "ats_pct": 0.385,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": -3.923,
+      "ou": "9-4",
+      "over_pct": 0.692,
+      "ou_streak": {
+        "type": "O",
+        "length": 4,
+        "display": "O4"
+      }
+    },
+    {
+      "team": "ATL",
+      "name": "Atlanta Falcons",
+      "games": 12,
+      "record": "3-9",
+      "ppg_for": 18.917,
+      "ppg_against": 25.5,
+      "streak": {
+        "type": "L",
+        "length": 5,
+        "display": "L5"
+      },
+      "ats": "3-9",
+      "ats_pct": 0.25,
+      "ats_streak": {
+        "type": "L",
+        "length": 5,
+        "display": "L5"
+      },
+      "avg_cover_margin": -3.5,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "BAL",
+      "name": "Baltimore Ravens",
+      "games": 12,
+      "record": "4-8",
+      "ppg_for": 22.083,
+      "ppg_against": 26.667,
+      "streak": {
+        "type": "L",
+        "length": 7,
+        "display": "L7"
+      },
+      "ats": "4-7-1",
+      "ats_pct": 0.364,
+      "ats_streak": {
+        "type": "W",
+        "length": 2,
+        "display": "W2"
+      },
+      "avg_cover_margin": -5.125,
+      "ou": "8-4",
+      "over_pct": 0.667,
+      "ou_streak": {
+        "type": "O",
+        "length": 4,
+        "display": "O4"
+      }
+    },
+    {
+      "team": "BUF",
+      "name": "Buffalo Bills",
+      "games": 12,
+      "record": "10-2",
+      "ppg_for": 29.167,
+      "ppg_against": 20.333,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "8-3-1",
+      "ats_pct": 0.727,
+      "ats_streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "avg_cover_margin": 3.375,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "O",
+        "length": 1,
+        "display": "O1"
+      }
+    },
+    {
+      "team": "CAR",
+      "name": "Carolina Panthers",
+      "games": 12,
+      "record": "6-6",
+      "ppg_for": 25.75,
+      "ppg_against": 26.583,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "5-7",
+      "ats_pct": 0.417,
+      "ats_streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "avg_cover_margin": 0.167,
+      "ou": "7-5",
+      "over_pct": 0.583,
+      "ou_streak": {
+        "type": "O",
+        "length": 3,
+        "display": "O3"
+      }
+    },
+    {
+      "team": "CHI",
+      "name": "Chicago Bears",
+      "games": 12,
+      "record": "10-2",
+      "ppg_for": 27.333,
+      "ppg_against": 20.083,
+      "streak": {
+        "type": "W",
+        "length": 7,
+        "display": "W7"
+      },
+      "ats": "8-4",
+      "ats_pct": 0.667,
+      "ats_streak": {
+        "type": "W",
+        "length": 2,
+        "display": "W2"
+      },
+      "avg_cover_margin": 4.5,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "CIN",
+      "name": "Cincinnati Bengals",
+      "games": 12,
+      "record": "8-4",
+      "ppg_for": 27.25,
+      "ppg_against": 20.917,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "6-5-1",
+      "ats_pct": 0.545,
+      "ats_streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "avg_cover_margin": 1.333,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "U",
+        "length": 3,
+        "display": "U3"
+      }
+    },
+    {
+      "team": "CLE",
+      "name": "Cleveland Browns",
+      "games": 12,
+      "record": "7-5",
+      "ppg_for": 19.0,
+      "ppg_against": 20.5,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "8-4",
+      "ats_pct": 0.667,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": 1.75,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "U",
+        "length": 2,
+        "display": "U2"
+      }
+    },
+    {
+      "team": "DAL",
+      "name": "Dallas Cowboys",
+      "games": 13,
+      "record": "5-8",
+      "ppg_for": 29.615,
+      "ppg_against": 29.769,
+      "streak": {
+        "type": "L",
+        "length": 2,
+        "display": "L2"
+      },
+      "ats": "4-8-1",
+      "ats_pct": 0.333,
+      "ats_streak": {
+        "type": "L",
+        "length": 2,
+        "display": "L2"
+      },
+      "avg_cover_margin": -2.808,
+      "ou": "9-4",
+      "over_pct": 0.692,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "DEN",
+      "name": "Denver Broncos",
+      "games": 12,
+      "record": "9-3",
+      "ppg_for": 23.5,
+      "ppg_against": 20.583,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "9-3",
+      "ats_pct": 0.75,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": -0.5,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "O",
+        "length": 1,
+        "display": "O1"
+      }
+    },
+    {
+      "team": "DET",
+      "name": "Detroit Lions",
+      "games": 12,
+      "record": "9-3",
+      "ppg_for": 28.583,
+      "ppg_against": 22.583,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "6-5-1",
+      "ats_pct": 0.545,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": 2.458,
+      "ou": "7-5",
+      "over_pct": 0.583,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "GB",
+      "name": "Green Bay Packers",
+      "games": 12,
+      "record": "7-5",
+      "ppg_for": 22.667,
+      "ppg_against": 22.25,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "6-5-1",
+      "ats_pct": 0.545,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": -0.417,
+      "ou": "4-8",
+      "over_pct": 0.333,
+      "ou_streak": {
+        "type": "O",
+        "length": 1,
+        "display": "O1"
+      }
+    },
+    {
+      "team": "HOU",
+      "name": "Houston Texans",
+      "games": 12,
+      "record": "5-7",
+      "ppg_for": 24.583,
+      "ppg_against": 21.5,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "4-8",
+      "ats_pct": 0.333,
+      "ats_streak": {
+        "type": "L",
+        "length": 2,
+        "display": "L2"
+      },
+      "avg_cover_margin": -1.208,
+      "ou": "7-5",
+      "over_pct": 0.583,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "IND",
+      "name": "Indianapolis Colts",
+      "games": 12,
+      "record": "3-9",
+      "ppg_for": 20.083,
+      "ppg_against": 27.583,
+      "streak": {
+        "type": "L",
+        "length": 2,
+        "display": "L2"
+      },
+      "ats": "6-6",
+      "ats_pct": 0.5,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": -4.5,
+      "ou": "7-5",
+      "over_pct": 0.583,
+      "ou_streak": {
+        "type": "O",
+        "length": 1,
+        "display": "O1"
+      }
+    },
+    {
+      "team": "JAX",
+      "name": "Jacksonville Jaguars",
+      "games": 12,
+      "record": "8-4",
+      "ppg_for": 27.75,
+      "ppg_against": 17.833,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "7-5",
+      "ats_pct": 0.583,
+      "ats_streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "avg_cover_margin": 4.75,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "KC",
+      "name": "Kansas City Chiefs",
+      "games": 12,
+      "record": "9-3",
+      "ppg_for": 24.833,
+      "ppg_against": 15.5,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "7-4-1",
+      "ats_pct": 0.636,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": 5.208,
+      "ou": "5-7",
+      "over_pct": 0.417,
+      "ou_streak": {
+        "type": "U",
+        "length": 2,
+        "display": "U2"
+      }
+    },
+    {
+      "team": "LA",
+      "name": "Los Angeles Rams",
+      "games": 12,
+      "record": "7-5",
+      "ppg_for": 23.667,
+      "ppg_against": 18.083,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "7-5",
+      "ats_pct": 0.583,
+      "ats_streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "avg_cover_margin": 0.875,
+      "ou": "5-7",
+      "over_pct": 0.417,
+      "ou_streak": {
+        "type": "U",
+        "length": 2,
+        "display": "U2"
+      }
+    },
+    {
+      "team": "LAC",
+      "name": "Los Angeles Chargers",
+      "games": 12,
+      "record": "1-11",
+      "ppg_for": 15.833,
+      "ppg_against": 26.75,
+      "streak": {
+        "type": "L",
+        "length": 3,
+        "display": "L3"
+      },
+      "ats": "1-10-1",
+      "ats_pct": 0.091,
+      "ats_streak": {
+        "type": "L",
+        "length": 3,
+        "display": "L3"
+      },
+      "avg_cover_margin": -8.208,
+      "ou": "5-7",
+      "over_pct": 0.417,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "LV",
+      "name": "Las Vegas Raiders",
+      "games": 12,
+      "record": "5-7",
+      "ppg_for": 24.25,
+      "ppg_against": 28.333,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "7-5",
+      "ats_pct": 0.583,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": 0.792,
+      "ou": "8-4",
+      "over_pct": 0.667,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "MIA",
+      "name": "Miami Dolphins",
+      "games": 12,
+      "record": "1-11",
+      "ppg_for": 14.917,
+      "ppg_against": 26.167,
+      "streak": {
+        "type": "L",
+        "length": 6,
+        "display": "L6"
+      },
+      "ats": "4-7-1",
+      "ats_pct": 0.364,
+      "ats_streak": {
+        "type": "L",
+        "length": 3,
+        "display": "L3"
+      },
+      "avg_cover_margin": -2.625,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "O",
+        "length": 1,
+        "display": "O1"
+      }
+    },
+    {
+      "team": "MIN",
+      "name": "Minnesota Vikings",
+      "games": 13,
+      "record": "10-3",
+      "ppg_for": 19.538,
+      "ppg_against": 15.462,
+      "streak": {
+        "type": "W",
+        "length": 3,
+        "display": "W3"
+      },
+      "ats": "7-6",
+      "ats_pct": 0.538,
+      "ats_streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "avg_cover_margin": 2.385,
+      "ou": "4-9",
+      "over_pct": 0.308,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "NE",
+      "name": "New England Patriots",
+      "games": 13,
+      "record": "7-6",
+      "ppg_for": 22.385,
+      "ppg_against": 22.0,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "6-6-1",
+      "ats_pct": 0.5,
+      "ats_streak": {
+        "type": "W",
+        "length": 3,
+        "display": "W3"
+      },
+      "avg_cover_margin": 0.615,
+      "ou": "8-5",
+      "over_pct": 0.615,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "NO",
+      "name": "New Orleans Saints",
+      "games": 12,
+      "record": "3-9",
+      "ppg_for": 20.333,
+      "ppg_against": 25.75,
+      "streak": {
+        "type": "L",
+        "length": 4,
+        "display": "L4"
+      },
+      "ats": "4-8",
+      "ats_pct": 0.333,
+      "ats_streak": {
+        "type": "L",
+        "length": 2,
+        "display": "L2"
+      },
+      "avg_cover_margin": -2.417,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "O",
+        "length": 1,
+        "display": "O1"
+      }
+    },
+    {
+      "team": "NYG",
+      "name": "New York Giants",
+      "games": 12,
+      "record": "7-4-1",
+      "ppg_for": 23.583,
+      "ppg_against": 23.083,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "7-5",
+      "ats_pct": 0.583,
+      "ats_streak": {
+        "type": "L",
+        "length": 2,
+        "display": "L2"
+      },
+      "avg_cover_margin": 2.875,
+      "ou": "8-4",
+      "over_pct": 0.667,
+      "ou_streak": {
+        "type": "O",
+        "length": 2,
+        "display": "O2"
+      }
+    },
+    {
+      "team": "NYJ",
+      "name": "New York Jets",
+      "games": 12,
+      "record": "4-8",
+      "ppg_for": 20.333,
+      "ppg_against": 24.167,
+      "streak": {
+        "type": "W",
+        "length": 2,
+        "display": "W2"
+      },
+      "ats": "6-5-1",
+      "ats_pct": 0.545,
+      "ats_streak": {
+        "type": "W",
+        "length": 2,
+        "display": "W2"
+      },
+      "avg_cover_margin": -1.333,
+      "ou": "5-7",
+      "over_pct": 0.417,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "PHI",
+      "name": "Philadelphia Eagles",
+      "games": 12,
+      "record": "4-8",
+      "ppg_for": 20.333,
+      "ppg_against": 26.167,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "3-9",
+      "ats_pct": 0.25,
+      "ats_streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "avg_cover_margin": -4.208,
+      "ou": "6-6",
+      "over_pct": 0.5,
+      "ou_streak": {
+        "type": "O",
+        "length": 2,
+        "display": "O2"
+      }
+    },
+    {
+      "team": "PIT",
+      "name": "Pittsburgh Steelers",
+      "games": 12,
+      "record": "8-4",
+      "ppg_for": 21.167,
+      "ppg_against": 18.0,
+      "streak": {
+        "type": "W",
+        "length": 2,
+        "display": "W2"
+      },
+      "ats": "8-4",
+      "ats_pct": 0.667,
+      "ats_streak": {
+        "type": "W",
+        "length": 2,
+        "display": "W2"
+      },
+      "avg_cover_margin": 2.75,
+      "ou": "5-7",
+      "over_pct": 0.417,
+      "ou_streak": {
+        "type": "U",
+        "length": 3,
+        "display": "U3"
+      }
+    },
+    {
+      "team": "SEA",
+      "name": "Seattle Seahawks",
+      "games": 12,
+      "record": "7-5",
+      "ppg_for": 23.0,
+      "ppg_against": 17.083,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "5-5-2",
+      "ats_pct": 0.5,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": 1.292,
+      "ou": "4-8",
+      "over_pct": 0.333,
+      "ou_streak": {
+        "type": "U",
+        "length": 4,
+        "display": "U4"
+      }
+    },
+    {
+      "team": "SF",
+      "name": "San Francisco 49ers",
+      "games": 12,
+      "record": "11-1",
+      "ppg_for": 30.75,
+      "ppg_against": 20.5,
+      "streak": {
+        "type": "W",
+        "length": 5,
+        "display": "W5"
+      },
+      "ats": "9-3",
+      "ats_pct": 0.75,
+      "ats_streak": {
+        "type": "W",
+        "length": 5,
+        "display": "W5"
+      },
+      "avg_cover_margin": 6.208,
+      "ou": "7-5",
+      "over_pct": 0.583,
+      "ou_streak": {
+        "type": "O",
+        "length": 1,
+        "display": "O1"
+      }
+    },
+    {
+      "team": "TB",
+      "name": "Tampa Bay Buccaneers",
+      "games": 12,
+      "record": "4-8",
+      "ppg_for": 21.917,
+      "ppg_against": 21.583,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "5-6-1",
+      "ats_pct": 0.455,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": 1.375,
+      "ou": "7-5",
+      "over_pct": 0.583,
+      "ou_streak": {
+        "type": "U",
+        "length": 1,
+        "display": "U1"
+      }
+    },
+    {
+      "team": "TEN",
+      "name": "Tennessee Titans",
+      "games": 12,
+      "record": "2-10",
+      "ppg_for": 20.333,
+      "ppg_against": 28.917,
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "ats": "5-7",
+      "ats_pct": 0.417,
+      "ats_streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "avg_cover_margin": -1.708,
+      "ou": "8-4",
+      "over_pct": 0.667,
+      "ou_streak": {
+        "type": "O",
+        "length": 7,
+        "display": "O7"
+      }
+    },
+    {
+      "team": "WAS",
+      "name": "Washington Commanders",
+      "games": 12,
+      "record": "5-6-1",
+      "ppg_for": 22.083,
+      "ppg_against": 23.917,
+      "streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "ats": "7-5",
+      "ats_pct": 0.583,
+      "ats_streak": {
+        "type": "L",
+        "length": 1,
+        "display": "L1"
+      },
+      "avg_cover_margin": 0.083,
+      "ou": "7-5",
+      "over_pct": 0.583,
+      "ou_streak": {
+        "type": "O",
+        "length": 2,
+        "display": "O2"
+      }
+    }
+  ],
+  "league": {
+    "games": 194,
+    "favorite_cover_pct": 0.524,
+    "home_cover_pct": 0.465,
+    "over_pct": 0.526,
+    "avg_total_points": 45.902,
+    "avg_posted_total": 44.881
+  },
+  "week_chips": [
+    {
+      "game_id": "2026_14_TB_BAL",
+      "away": "TB",
+      "home": "BAL",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "BAL off a bye",
+          "team": "BAL",
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "ats",
+          "text": "BAL 0-5 ATS at home",
+          "team": "BAL",
+          "weight": 6
+        },
+        {
+          "kind": "ou",
+          "text": "Over 4-1 in TB road games",
+          "team": "TB",
+          "weight": 7
+        },
+        {
+          "kind": "ou",
+          "text": "Over hit 4 straight (BAL)",
+          "team": "BAL",
+          "weight": 7
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_KC_CIN",
+      "away": "KC",
+      "home": "CIN",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "ou",
+          "text": "Under hit 3 straight (CIN)",
+          "team": "CIN",
+          "weight": 7
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_HOU_WAS",
+      "away": "HOU",
+      "home": "WAS",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_DEN_NYJ",
+      "away": "DEN",
+      "home": "NYJ",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "NYJ off a bye",
+          "team": "NYJ",
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "DEN crosses 2 time zones",
+          "team": "DEN",
+          "weight": 4
+        },
+        {
+          "kind": "ats",
+          "text": "DEN 4-1 ATS last 5",
+          "team": "DEN",
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_CHI_MIA",
+      "away": "CHI",
+      "home": "MIA",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Wind 18 mph",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "ats",
+          "text": "CHI 4-1 ATS on the road",
+          "team": "CHI",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "MIA 1-3 ATS at home",
+          "team": "MIA",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "MIA 1-4 ATS last 5",
+          "team": "MIA",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "MIA failed to cover 3 straight",
+          "team": "MIA",
+          "weight": 6
+        },
+        {
+          "kind": "ou",
+          "text": "Over 4-1 in CHI road games",
+          "team": "CHI",
+          "weight": 7
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_TEN_DET",
+      "away": "TEN",
+      "home": "DET",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "ats",
+          "text": "DET 4-1 ATS last 5",
+          "team": "DET",
+          "weight": 6
+        },
+        {
+          "kind": "ou",
+          "text": "Over hit 7 straight (TEN)",
+          "team": "TEN",
+          "weight": 7
+        },
+        {
+          "kind": "weather",
+          "text": "Indoors",
+          "team": null,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_ATL_CLE",
+      "away": "ATL",
+      "home": "CLE",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Wind 15 mph",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "ats",
+          "text": "ATL 0-5 ATS last 5",
+          "team": "ATL",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "ATL failed to cover 5 straight",
+          "team": "ATL",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "CLE 5-1 ATS at home",
+          "team": "CLE",
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_NO_CAR",
+      "away": "NO",
+      "home": "CAR",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "Divisional",
+          "team": null,
+          "weight": 4
+        },
+        {
+          "kind": "situation",
+          "text": "Rematch this season",
+          "team": null,
+          "weight": 4
+        },
+        {
+          "kind": "ats",
+          "text": "NO 4-1 ATS on the road",
+          "team": "NO",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "NO 1-4 ATS last 5",
+          "team": "NO",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "CAR 1-4 ATS at home",
+          "team": "CAR",
+          "weight": 6
+        },
+        {
+          "kind": "ou",
+          "text": "Over 5-0 in CAR home games",
+          "team": "CAR",
+          "weight": 7
+        },
+        {
+          "kind": "ou",
+          "text": "Over hit 3 straight (CAR)",
+          "team": "CAR",
+          "weight": 7
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_IND_PHI",
+      "away": "IND",
+      "home": "PHI",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "IND off a bye",
+          "team": "IND",
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "ats",
+          "text": "PHI 1-5 ATS at home",
+          "team": "PHI",
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "away": "LAC",
+      "home": "LV",
+      "kickoff_utc": "2026-12-13T21:05:00+00:00",
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "LV off a bye",
+          "team": "LV",
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "Divisional",
+          "team": null,
+          "weight": 4
+        },
+        {
+          "kind": "situation",
+          "text": "Rematch this season",
+          "team": null,
+          "weight": 4
+        },
+        {
+          "kind": "ats",
+          "text": "LAC 1-4 ATS on the road",
+          "team": "LAC",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "LAC 1-4 ATS last 5",
+          "team": "LAC",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "LAC failed to cover 3 straight",
+          "team": "LAC",
+          "weight": 6
+        },
+        {
+          "kind": "weather",
+          "text": "Indoors",
+          "team": null,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_NYG_SEA",
+      "away": "NYG",
+      "home": "SEA",
+      "kickoff_utc": "2026-12-13T21:25:00+00:00",
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "NYG travels 2,396 mi",
+          "team": "NYG",
+          "weight": 5
+        },
+        {
+          "kind": "ou",
+          "text": "Under hit 4 straight (SEA)",
+          "team": "SEA",
+          "weight": 7
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_LA_SF",
+      "away": "LA",
+      "home": "SF",
+      "kickoff_utc": "2026-12-13T21:25:00+00:00",
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "situation",
+          "text": "Divisional",
+          "team": null,
+          "weight": 4
+        },
+        {
+          "kind": "situation",
+          "text": "Rematch this season",
+          "team": null,
+          "weight": 4
+        },
+        {
+          "kind": "ats",
+          "text": "LA 4-1 ATS on the road",
+          "team": "LA",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "LA 4-1 ATS last 5",
+          "team": "LA",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "SF 5-0 ATS last 5",
+          "team": "SF",
+          "weight": 6
+        },
+        {
+          "kind": "ats",
+          "text": "SF covered 5 straight",
+          "team": "SF",
+          "weight": 6
+        },
+        {
+          "kind": "ou",
+          "text": "Over 4-1 in LA road games",
+          "team": "LA",
+          "weight": 7
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_BUF_GB",
+      "away": "BUF",
+      "home": "GB",
+      "kickoff_utc": "2026-12-14T01:20:00+00:00",
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "29\u00b0F",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "ou",
+          "text": "Under 4-1 in GB home games",
+          "team": "GB",
+          "weight": 7
+        }
+      ]
+    },
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "away": "PIT",
+      "home": "JAX",
+      "kickoff_utc": "2026-12-15T01:15:00+00:00",
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null,
+          "weight": 2
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null,
+          "weight": 3
+        },
+        {
+          "kind": "ou",
+          "text": "Under hit 3 straight (PIT)",
+          "team": "PIT",
+          "weight": 7
+        }
+      ]
+    }
+  ]
+}

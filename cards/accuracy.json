@@ -1,0 +1,252 @@
+{
+  "model_version": "v15",
+  "generated_at": "2026-12-11T06:56:27+00:00",
+  "disclaimer": "For information and entertainment only. Not betting advice.",
+  "live": {
+    "games_logged": 143,
+    "games_graded": 129,
+    "games_pending": 14,
+    "straight_up_pct": 0.648,
+    "avg_margin_error": 9.583,
+    "log_loss": 0.602,
+    "range80_coverage": 0.783,
+    "confidence_tiers": [
+      {
+        "confidence_at_least": 0.5,
+        "games": 128,
+        "model_right_pct": 0.648
+      },
+      {
+        "confidence_at_least": 0.6,
+        "games": 85,
+        "model_right_pct": 0.718
+      },
+      {
+        "confidence_at_least": 0.7,
+        "games": 37,
+        "model_right_pct": 0.811
+      },
+      {
+        "confidence_at_least": 0.8,
+        "games": 15,
+        "model_right_pct": 1.0
+      }
+    ],
+    "calibration": [
+      {
+        "bucket": "(0.0, 0.3]",
+        "games": 7,
+        "predicted": 0.257,
+        "actual": 0.286
+      },
+      {
+        "bucket": "(0.3, 0.4]",
+        "games": 24,
+        "predicted": 0.338,
+        "actual": 0.25
+      },
+      {
+        "bucket": "(0.4, 0.5]",
+        "games": 21,
+        "predicted": 0.459,
+        "actual": 0.429
+      },
+      {
+        "bucket": "(0.5, 0.6]",
+        "games": 22,
+        "predicted": 0.552,
+        "actual": 0.455
+      },
+      {
+        "bucket": "(0.6, 0.7]",
+        "games": 24,
+        "predicted": 0.658,
+        "actual": 0.542
+      },
+      {
+        "bucket": "(0.7, 1.0]",
+        "games": 30,
+        "predicted": 0.795,
+        "actual": 0.833
+      }
+    ],
+    "by_week": [
+      {
+        "season": 2026,
+        "week": 5,
+        "games": 14,
+        "straight_up_correct": 9,
+        "avg_margin_error": 9.593
+      },
+      {
+        "season": 2026,
+        "week": 6,
+        "games": 14,
+        "straight_up_correct": 8,
+        "avg_margin_error": 8.313
+      },
+      {
+        "season": 2026,
+        "week": 7,
+        "games": 14,
+        "straight_up_correct": 7,
+        "avg_margin_error": 11.066
+      },
+      {
+        "season": 2026,
+        "week": 8,
+        "games": 14,
+        "straight_up_correct": 10,
+        "avg_margin_error": 10.617
+      },
+      {
+        "season": 2026,
+        "week": 9,
+        "games": 15,
+        "straight_up_correct": 12,
+        "avg_margin_error": 9.359
+      },
+      {
+        "season": 2026,
+        "week": 10,
+        "games": 14,
+        "straight_up_correct": 8,
+        "avg_margin_error": 10.751
+      },
+      {
+        "season": 2026,
+        "week": 11,
+        "games": 13,
+        "straight_up_correct": 9,
+        "avg_margin_error": 8.187
+      },
+      {
+        "season": 2026,
+        "week": 12,
+        "games": 16,
+        "straight_up_correct": 10,
+        "avg_margin_error": 9.353
+      },
+      {
+        "season": 2026,
+        "week": 13,
+        "games": 14,
+        "straight_up_correct": 9,
+        "avg_margin_error": 9.356
+      },
+      {
+        "season": 2026,
+        "week": 14,
+        "games": 1,
+        "straight_up_correct": 1,
+        "avg_margin_error": 3.961
+      }
+    ],
+    "market": {
+      "games": 129,
+      "model_mae": 9.583,
+      "line_mae": 9.008,
+      "market_straight_up_pct": 0.711
+    },
+    "totals": {
+      "games": 129,
+      "avg_total_error": 10.966,
+      "bias": -0.339,
+      "range80_coverage": 0.767,
+      "market": {
+        "games": 129,
+        "model_mae": 10.966,
+        "line_mae": 10.593
+      }
+    }
+  },
+  "backtest": {
+    "games": 3031,
+    "seasons": "2014-2026",
+    "avg_margin_error": 10.193,
+    "straight_up_pct": 0.643,
+    "log_loss": 0.63,
+    "confidence_tiers": [
+      {
+        "confidence_at_least": 0.5,
+        "games": 3031,
+        "model_right_pct": 0.643,
+        "market_right_pct": 0.666
+      },
+      {
+        "confidence_at_least": 0.6,
+        "games": 2038,
+        "model_right_pct": 0.696,
+        "market_right_pct": 0.701
+      },
+      {
+        "confidence_at_least": 0.7,
+        "games": 1155,
+        "model_right_pct": 0.758,
+        "market_right_pct": 0.752
+      },
+      {
+        "confidence_at_least": 0.8,
+        "games": 478,
+        "model_right_pct": 0.803,
+        "market_right_pct": 0.803
+      }
+    ],
+    "calibration": [
+      {
+        "bucket": "(0.0, 0.3]",
+        "games": 321,
+        "predicted": 0.219,
+        "actual": 0.252
+      },
+      {
+        "bucket": "(0.3, 0.4]",
+        "games": 365,
+        "predicted": 0.354,
+        "actual": 0.386
+      },
+      {
+        "bucket": "(0.4, 0.5]",
+        "games": 444,
+        "predicted": 0.451,
+        "actual": 0.432
+      },
+      {
+        "bucket": "(0.5, 0.6]",
+        "games": 549,
+        "predicted": 0.551,
+        "actual": 0.51
+      },
+      {
+        "bucket": "(0.6, 0.7]",
+        "games": 518,
+        "predicted": 0.652,
+        "actual": 0.614
+      },
+      {
+        "bucket": "(0.7, 1.0]",
+        "games": 834,
+        "predicted": 0.794,
+        "actual": 0.763
+      }
+    ],
+    "market": {
+      "line_mae": 9.867,
+      "log_loss": 0.609,
+      "straight_up_pct": 0.666
+    }
+  },
+  "backtest_totals": {
+    "games": 3043,
+    "seasons": "2014-2026",
+    "avg_total_error": 10.744,
+    "bias": 0.362,
+    "market": {
+      "line_mae": 10.442
+    }
+  },
+  "notes": [
+    "'live' only counts predictions saved before kickoff.",
+    "'backtest' re-predicts past weeks using only data available before each week."
+  ]
+}
