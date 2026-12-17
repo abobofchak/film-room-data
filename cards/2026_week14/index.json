@@ -1,0 +1,144 @@
+{
+  "card_version": 1,
+  "model_version": "v15",
+  "generated_at": "2026-12-14T02:23:41+00:00",
+  "season": 2026,
+  "week": 14,
+  "disclaimer": "For information and entertainment only. Not betting advice.",
+  "games": [
+    {
+      "game_id": "2026_14_BUF_GB",
+      "kickoff_et": "2026-12-13 20:20 ET",
+      "kickoff_utc": "2026-12-14T01:20:00+00:00",
+      "away": "BUF",
+      "home": "GB",
+      "predicted_margin_home": -1.948,
+      "favored_team": "BUF",
+      "win_prob_favored": 0.544,
+      "margin_range_80": [
+        -18.534,
+        14.492
+      ],
+      "predicted_total": 47.068,
+      "projected_score": {
+        "home": 22.56,
+        "away": 24.508
+      },
+      "total_range_80": [
+        30.186,
+        64.657
+      ],
+      "away_name": "Buffalo Bills",
+      "home_name": "Green Bay Packers",
+      "stadium": "Lambeau Field",
+      "city": "Green Bay, WI",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 29.5,
+        "wind_mph": 3.0,
+        "precip_chance_pct": 0.0,
+        "summary": "Mostly Clear"
+      },
+      "records": {
+        "home": "7-5",
+        "away": "10-2"
+      },
+      "market": {
+        "spread_home": -2.5,
+        "favorite": "BUF",
+        "favorite_spread": 2.5,
+        "total_line": 51.5
+      },
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "30\u00b0F",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "ou",
+          "text": "Under 4-1 in GB home games",
+          "team": "GB"
+        }
+      ],
+      "badges": [
+        "freezing",
+        "playoff_push"
+      ],
+      "card": "2026_14_BUF_GB.json"
+    },
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "kickoff_et": "2026-12-14 20:15 ET",
+      "kickoff_utc": "2026-12-15T01:15:00+00:00",
+      "away": "PIT",
+      "home": "JAX",
+      "predicted_margin_home": 3.961,
+      "favored_team": "JAX",
+      "win_prob_favored": 0.631,
+      "margin_range_80": [
+        -12.625,
+        20.401
+      ],
+      "predicted_total": 42.444,
+      "projected_score": {
+        "home": 23.203,
+        "away": 19.241
+      },
+      "total_range_80": [
+        25.563,
+        60.033
+      ],
+      "away_name": "Pittsburgh Steelers",
+      "home_name": "Jacksonville Jaguars",
+      "stadium": "EverBank Stadium",
+      "city": "Jacksonville, FL",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 67.0,
+        "wind_mph": 10.0,
+        "precip_chance_pct": 80.0,
+        "summary": "Showers And Thunderstorms Likely"
+      },
+      "records": {
+        "home": "8-4",
+        "away": "8-4"
+      },
+      "market": {
+        "spread_home": 6.5,
+        "favorite": "JAX",
+        "favorite_spread": 6.5,
+        "total_line": 37.5
+      },
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "ou",
+          "text": "Under hit 3 straight (PIT)",
+          "team": "PIT"
+        }
+      ],
+      "badges": [
+        "precipitation",
+        "playoff_push"
+      ],
+      "card": "2026_14_PIT_JAX.json"
+    }
+  ]
+}
