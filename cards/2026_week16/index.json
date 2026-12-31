@@ -1,0 +1,718 @@
+{
+  "card_version": 1,
+  "model_version": "v15",
+  "generated_at": "2026-12-27T17:18:59+00:00",
+  "season": 2026,
+  "week": 16,
+  "disclaimer": "For information and entertainment only. Not betting advice.",
+  "games": [
+    {
+      "game_id": "2026_16_TB_ATL",
+      "kickoff_et": "2026-12-27 13:00 ET",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "away": "TB",
+      "home": "ATL",
+      "predicted_margin_home": -0.227,
+      "favored_team": "TB",
+      "win_prob_favored": 0.507,
+      "margin_range_80": [
+        -16.784,
+        16.182
+      ],
+      "predicted_total": 43.667,
+      "projected_score": {
+        "home": 21.72,
+        "away": 21.947
+      },
+      "total_range_80": [
+        26.836,
+        61.193
+      ],
+      "away_name": "Tampa Bay Buccaneers",
+      "home_name": "Atlanta Falcons",
+      "stadium": "Mercedes-Benz Stadium",
+      "city": "Atlanta, GA",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 41.333,
+        "wind_mph": 5.0,
+        "precip_chance_pct": 35.0,
+        "summary": "Chance Rain Showers"
+      },
+      "records": {
+        "home": "4-10",
+        "away": "5-9"
+      },
+      "market": {
+        "spread_home": -3.0,
+        "favorite": "TB",
+        "favorite_spread": 3.0,
+        "total_line": 40.5
+      },
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "Divisional",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "Rematch this season",
+          "team": null
+        },
+        {
+          "kind": "ats",
+          "text": "ATL 1-6 ATS at home",
+          "team": "ATL"
+        }
+      ],
+      "badges": [
+        "precipitation",
+        "divisional"
+      ],
+      "card": "2026_16_TB_ATL.json"
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "kickoff_et": "2026-12-27 13:00 ET",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "away": "CAR",
+      "home": "PIT",
+      "predicted_margin_home": 3.57,
+      "favored_team": "PIT",
+      "win_prob_favored": 0.631,
+      "margin_range_80": [
+        -12.986,
+        19.98
+      ],
+      "predicted_total": 44.016,
+      "projected_score": {
+        "home": 23.793,
+        "away": 20.223
+      },
+      "total_range_80": [
+        27.185,
+        61.542
+      ],
+      "away_name": "Carolina Panthers",
+      "home_name": "Pittsburgh Steelers",
+      "stadium": "Acrisure Stadium",
+      "city": "Pittsburgh, PA",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 45.667,
+        "wind_mph": 7.0,
+        "precip_chance_pct": 0.0,
+        "summary": "Mostly Cloudy"
+      },
+      "records": {
+        "home": "8-5-1",
+        "away": "8-6"
+      },
+      "market": {
+        "spread_home": -3.0,
+        "favorite": "CAR",
+        "favorite_spread": 3.0,
+        "total_line": 42.5
+      },
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "ats",
+          "text": "PIT 6-1 ATS at home",
+          "team": "PIT"
+        },
+        {
+          "kind": "ou",
+          "text": "Over hit 5 straight (CAR)",
+          "team": "CAR"
+        },
+        {
+          "kind": "ou",
+          "text": "Under hit 5 straight (PIT)",
+          "team": "PIT"
+        }
+      ],
+      "badges": [
+        "qb_injury",
+        "playoff_push"
+      ],
+      "card": "2026_16_CAR_PIT.json"
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "kickoff_et": "2026-12-27 13:00 ET",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "away": "ARI",
+      "home": "NO",
+      "predicted_margin_home": 2.039,
+      "favored_team": "NO",
+      "win_prob_favored": 0.562,
+      "margin_range_80": [
+        -14.517,
+        18.449
+      ],
+      "predicted_total": 46.181,
+      "projected_score": {
+        "home": 24.11,
+        "away": 22.071
+      },
+      "total_range_80": [
+        29.349,
+        63.707
+      ],
+      "away_name": "Arizona Cardinals",
+      "home_name": "New Orleans Saints",
+      "stadium": "Caesars Superdome",
+      "city": "New Orleans, LA",
+      "weather": {
+        "indoors": true,
+        "source": "indoors",
+        "temp_f": null,
+        "wind_mph": null,
+        "precip_chance_pct": null,
+        "summary": null
+      },
+      "records": {
+        "home": "4-10",
+        "away": "4-10"
+      },
+      "market": {
+        "spread_home": 7.5,
+        "favorite": "NO",
+        "favorite_spread": 7.5,
+        "total_line": 44.5
+      },
+      "chips": [
+        {
+          "kind": "ats",
+          "text": "ARI 1-4 ATS last 5",
+          "team": "ARI"
+        },
+        {
+          "kind": "ats",
+          "text": "NO 0-7 ATS at home",
+          "team": "NO"
+        },
+        {
+          "kind": "ou",
+          "text": "Over hit 5 straight (ARI)",
+          "team": "ARI"
+        },
+        {
+          "kind": "ou",
+          "text": "Over hit 3 straight (NO)",
+          "team": "NO"
+        }
+      ],
+      "badges": [
+        "qb_injury"
+      ],
+      "card": "2026_16_ARI_NO.json"
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "kickoff_et": "2026-12-27 13:00 ET",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "away": "LAC",
+      "home": "MIA",
+      "predicted_margin_home": -5.01,
+      "favored_team": "LAC",
+      "win_prob_favored": 0.676,
+      "margin_range_80": [
+        -21.567,
+        11.4
+      ],
+      "predicted_total": 43.547,
+      "projected_score": {
+        "home": 19.268,
+        "away": 24.278
+      },
+      "total_range_80": [
+        26.715,
+        61.073
+      ],
+      "away_name": "Los Angeles Chargers",
+      "home_name": "Miami Dolphins",
+      "stadium": "Hard Rock Stadium",
+      "city": "Miami Gardens, FL",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 78.0,
+        "wind_mph": 3.0,
+        "precip_chance_pct": 28.0,
+        "summary": "Slight Chance Rain Showers"
+      },
+      "records": {
+        "home": "1-13",
+        "away": "2-12"
+      },
+      "market": {
+        "spread_home": -4.5,
+        "favorite": "LAC",
+        "favorite_spread": 4.5,
+        "total_line": 42.5
+      },
+      "chips": [
+        {
+          "kind": "weather",
+          "text": "Rain or snow possible",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "LAC crosses 3 time zones",
+          "team": "LAC"
+        },
+        {
+          "kind": "ats",
+          "text": "LAC 1-4 ATS last 5",
+          "team": "LAC"
+        },
+        {
+          "kind": "ats",
+          "text": "MIA 1-4 ATS last 5",
+          "team": "MIA"
+        }
+      ],
+      "badges": [
+        "precipitation",
+        "west_coast_early",
+        "long_travel"
+      ],
+      "card": "2026_16_LAC_MIA.json"
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "kickoff_et": "2026-12-27 13:00 ET",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "away": "CLE",
+      "home": "BAL",
+      "predicted_margin_home": 0.47,
+      "favored_team": "BAL",
+      "win_prob_favored": 0.511,
+      "margin_range_80": [
+        -16.087,
+        16.88
+      ],
+      "predicted_total": 39.841,
+      "projected_score": {
+        "home": 20.156,
+        "away": 19.686
+      },
+      "total_range_80": [
+        23.01,
+        57.367
+      ],
+      "away_name": "Cleveland Browns",
+      "home_name": "Baltimore Ravens",
+      "stadium": "M&T Bank Stadium",
+      "city": "Baltimore, MD",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 44.667,
+        "wind_mph": 5.0,
+        "precip_chance_pct": 5.0,
+        "summary": "Cloudy"
+      },
+      "records": {
+        "home": "4-9-1",
+        "away": "8-6"
+      },
+      "market": {
+        "spread_home": 3.0,
+        "favorite": "BAL",
+        "favorite_spread": 3.0,
+        "total_line": 42.5
+      },
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "Divisional",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "Rematch this season",
+          "team": null
+        },
+        {
+          "kind": "ats",
+          "text": "BAL 0-6 ATS at home",
+          "team": "BAL"
+        }
+      ],
+      "badges": [
+        "divisional",
+        "playoff_push"
+      ],
+      "card": "2026_16_CLE_BAL.json"
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "kickoff_et": "2026-12-27 13:00 ET",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "away": "NE",
+      "home": "NYJ",
+      "predicted_margin_home": 2.032,
+      "favored_team": "NYJ",
+      "win_prob_favored": 0.564,
+      "margin_range_80": [
+        -14.525,
+        18.441
+      ],
+      "predicted_total": 43.476,
+      "projected_score": {
+        "home": 22.754,
+        "away": 20.722
+      },
+      "total_range_80": [
+        26.645,
+        61.002
+      ],
+      "away_name": "New England Patriots",
+      "home_name": "New York Jets",
+      "stadium": "MetLife Stadium",
+      "city": "East Rutherford, NJ",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 47.667,
+        "wind_mph": 3.0,
+        "precip_chance_pct": 2.0,
+        "summary": "Cloudy"
+      },
+      "records": {
+        "home": "5-9",
+        "away": "8-6"
+      },
+      "market": {
+        "spread_home": 2.5,
+        "favorite": "NYJ",
+        "favorite_spread": 2.5,
+        "total_line": 41.5
+      },
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "Divisional",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "Rematch this season",
+          "team": null
+        },
+        {
+          "kind": "ats",
+          "text": "NE 4-1 ATS last 5",
+          "team": "NE"
+        }
+      ],
+      "badges": [
+        "qb_injury",
+        "divisional",
+        "playoff_push"
+      ],
+      "card": "2026_16_NE_NYJ.json"
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "kickoff_et": "2026-12-27 16:05 ET",
+      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "away": "TEN",
+      "home": "LV",
+      "predicted_margin_home": 3.004,
+      "favored_team": "LV",
+      "win_prob_favored": 0.584,
+      "margin_range_80": [
+        -13.552,
+        19.414
+      ],
+      "predicted_total": 49.222,
+      "projected_score": {
+        "home": 26.113,
+        "away": 23.109
+      },
+      "total_range_80": [
+        32.391,
+        66.748
+      ],
+      "away_name": "Tennessee Titans",
+      "home_name": "Las Vegas Raiders",
+      "stadium": "Allegiant Stadium",
+      "city": "Las Vegas, NV",
+      "weather": {
+        "indoors": true,
+        "source": "indoors",
+        "temp_f": null,
+        "wind_mph": null,
+        "precip_chance_pct": null,
+        "summary": null
+      },
+      "records": {
+        "home": "5-9",
+        "away": "3-11"
+      },
+      "market": {
+        "spread_home": 3.0,
+        "favorite": "LV",
+        "favorite_spread": 3.0,
+        "total_line": 51.5
+      },
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "TEN travels 1,580 mi",
+          "team": "TEN"
+        },
+        {
+          "kind": "ats",
+          "text": "TEN covered 3 straight",
+          "team": "TEN"
+        },
+        {
+          "kind": "weather",
+          "text": "Indoors",
+          "team": null
+        }
+      ],
+      "badges": [
+        "long_travel",
+        "playoff_push"
+      ],
+      "card": "2026_16_TEN_LV.json"
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "kickoff_et": "2026-12-27 16:25 ET",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "away": "SF",
+      "home": "KC",
+      "predicted_margin_home": -2.414,
+      "favored_team": "SF",
+      "win_prob_favored": 0.567,
+      "margin_range_80": [
+        -18.971,
+        13.995
+      ],
+      "predicted_total": 50.535,
+      "projected_score": {
+        "home": 24.061,
+        "away": 26.475
+      },
+      "total_range_80": [
+        33.704,
+        68.061
+      ],
+      "away_name": "San Francisco 49ers",
+      "home_name": "Kansas City Chiefs",
+      "stadium": "GEHA Field at Arrowhead Stadium",
+      "city": "Kansas City, MO",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 44.0,
+        "wind_mph": 5.0,
+        "precip_chance_pct": 0.0,
+        "summary": "Mostly Sunny"
+      },
+      "records": {
+        "home": "9-5",
+        "away": "13-1"
+      },
+      "market": {
+        "spread_home": -2.5,
+        "favorite": "SF",
+        "favorite_spread": 2.5,
+        "total_line": 47.5
+      },
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "situation",
+          "text": "SF crosses 2 time zones",
+          "team": "SF"
+        },
+        {
+          "kind": "ats",
+          "text": "SF 5-1 ATS on the road",
+          "team": "SF"
+        },
+        {
+          "kind": "ats",
+          "text": "SF 5-0 ATS last 5",
+          "team": "SF"
+        }
+      ],
+      "badges": [
+        "playoff_push"
+      ],
+      "card": "2026_16_SF_KC.json"
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "kickoff_et": "2026-12-27 20:20 ET",
+      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "away": "JAX",
+      "home": "DAL",
+      "predicted_margin_home": -0.132,
+      "favored_team": "JAX",
+      "win_prob_favored": 0.518,
+      "margin_range_80": [
+        -16.689,
+        16.278
+      ],
+      "predicted_total": 51.959,
+      "projected_score": {
+        "home": 25.913,
+        "away": 26.045
+      },
+      "total_range_80": [
+        35.128,
+        69.485
+      ],
+      "away_name": "Jacksonville Jaguars",
+      "home_name": "Dallas Cowboys",
+      "stadium": "AT&T Stadium",
+      "city": "Arlington, TX",
+      "weather": {
+        "indoors": false,
+        "source": "nws_forecast",
+        "temp_f": 46.75,
+        "wind_mph": 0.0,
+        "precip_chance_pct": 0.0,
+        "summary": "Clear"
+      },
+      "records": {
+        "home": "5-9",
+        "away": "10-4"
+      },
+      "market": {
+        "spread_home": -3.0,
+        "favorite": "JAX",
+        "favorite_spread": 3.0,
+        "total_line": 55.5
+      },
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "ats",
+          "text": "DAL 1-4 ATS last 5",
+          "team": "DAL"
+        },
+        {
+          "kind": "ats",
+          "text": "DAL failed to cover 3 straight",
+          "team": "DAL"
+        },
+        {
+          "kind": "ou",
+          "text": "Under hit 3 straight (JAX)",
+          "team": "JAX"
+        }
+      ],
+      "badges": [
+        "playoff_push"
+      ],
+      "card": "2026_16_JAX_DAL.json"
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_et": "2026-12-28 20:15 ET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "away": "NYG",
+      "home": "DET",
+      "predicted_margin_home": 9.727,
+      "favored_team": "DET",
+      "win_prob_favored": 0.783,
+      "margin_range_80": [
+        -6.83,
+        26.136
+      ],
+      "predicted_total": 51.179,
+      "projected_score": {
+        "home": 30.453,
+        "away": 20.726
+      },
+      "total_range_80": [
+        34.348,
+        68.705
+      ],
+      "away_name": "New York Giants",
+      "home_name": "Detroit Lions",
+      "stadium": "Ford Field",
+      "city": "Detroit, MI",
+      "weather": {
+        "indoors": true,
+        "source": "indoors",
+        "temp_f": null,
+        "wind_mph": null,
+        "precip_chance_pct": null,
+        "summary": null
+      },
+      "records": {
+        "home": "11-3",
+        "away": "8-5-1"
+      },
+      "market": {
+        "spread_home": 6.0,
+        "favorite": "DET",
+        "favorite_spread": 6.0,
+        "total_line": 50.5
+      },
+      "chips": [
+        {
+          "kind": "situation",
+          "text": "Playoff push",
+          "team": null
+        },
+        {
+          "kind": "weather",
+          "text": "Indoors",
+          "team": null
+        }
+      ],
+      "badges": [
+        "playoff_push"
+      ],
+      "card": "2026_16_NYG_DET.json"
+    }
+  ]
+}

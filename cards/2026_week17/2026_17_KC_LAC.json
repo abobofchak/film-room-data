@@ -1,0 +1,2371 @@
+{
+  "card_version": 2,
+  "model_version": "v15",
+  "generated_at": "2026-12-31T20:47:33+00:00",
+  "disclaimer": "For information and entertainment only. Not betting advice.",
+  "game": {
+    "game_id": "2026_17_KC_LAC",
+    "season": 2026,
+    "week": 17,
+    "kickoff_et": "2027-01-02 20:00 ET",
+    "kickoff_utc": "2027-01-03T01:00:00+00:00",
+    "away": "KC",
+    "home": "LAC",
+    "stadium": "SoFi Stadium",
+    "neutral_site": false,
+    "away_name": "Kansas City Chiefs",
+    "home_name": "Los Angeles Chargers",
+    "city": "Inglewood, CA",
+    "divisional": true
+  },
+  "model": {
+    "predicted_margin_home": -7.312,
+    "favored_team": "KC",
+    "predicted_winning_margin": 7.312,
+    "win_prob_home": 0.246,
+    "win_prob_away": 0.754,
+    "margin_range_50": [
+      -16.027,
+      0.106
+    ],
+    "margin_range_80": [
+      -23.863,
+      9.078
+    ],
+    "typical_error_points": 13.064,
+    "uncertainty_basis": "walk-forward backtest, 3076 games",
+    "summary": "Model favors KC by 7.3 points (75% win chance). Biggest factors: Elo rating (KC +4.2), Quarterback rating (KC +2.3), Scoring margin (last 8 games) (KC +1.8). The baseline of +1.9 covers typical home-field advantage.",
+    "baseline_points": 1.893,
+    "groups": [
+      {
+        "group": "Team strength",
+        "points": -7.925,
+        "favors": "KC"
+      },
+      {
+        "group": "Quarterback",
+        "points": -2.022,
+        "favors": "KC"
+      },
+      {
+        "group": "Venue & situation",
+        "points": -0.931,
+        "favors": "KC"
+      },
+      {
+        "group": "Defense",
+        "points": 0.535,
+        "favors": "LAC"
+      },
+      {
+        "group": "Travel",
+        "points": 0.499,
+        "favors": "LAC"
+      },
+      {
+        "group": "Offense",
+        "points": 0.442,
+        "favors": "LAC"
+      },
+      {
+        "group": "Rest & schedule",
+        "points": 0.195,
+        "favors": "LAC"
+      }
+    ],
+    "top_drivers": [
+      {
+        "label": "Elo rating",
+        "group": "Team strength",
+        "favors": "KC",
+        "points": 4.204
+      },
+      {
+        "label": "Quarterback rating",
+        "group": "Quarterback",
+        "favors": "KC",
+        "points": 2.256
+      },
+      {
+        "label": "Scoring margin (last 8 games)",
+        "group": "Team strength",
+        "favors": "KC",
+        "points": 1.823
+      },
+      {
+        "label": "Rushing offense EPA/play (recent-weighted)",
+        "group": "Offense",
+        "favors": "KC",
+        "points": 1.347
+      },
+      {
+        "label": "Offense EPA/play (recent-weighted)",
+        "group": "Offense",
+        "favors": "LAC",
+        "points": 1.296
+      },
+      {
+        "label": "Scoring margin (season blend)",
+        "group": "Team strength",
+        "favors": "KC",
+        "points": 1.113
+      }
+    ],
+    "features": [
+      {
+        "name": "elo_diff",
+        "label": "Elo rating",
+        "group": "Team strength",
+        "value": -215.691,
+        "points": -4.204,
+        "favors": "KC"
+      },
+      {
+        "name": "qb_rating_diff",
+        "label": "Quarterback rating",
+        "group": "Quarterback",
+        "value": -0.134,
+        "points": -2.256,
+        "favors": "KC",
+        "home_value": 0.052,
+        "away_value": 0.186
+      },
+      {
+        "name": "margin_r8_diff",
+        "label": "Scoring margin (last 8 games)",
+        "group": "Team strength",
+        "value": -14.25,
+        "points": -1.823,
+        "favors": "KC",
+        "home_value": -5.0,
+        "away_value": 9.25
+      },
+      {
+        "name": "epa_off_rush_ewm_diff",
+        "label": "Rushing offense EPA/play (recent-weighted)",
+        "group": "Offense",
+        "value": -0.13,
+        "points": -1.347,
+        "favors": "KC",
+        "home_value": -0.13,
+        "away_value": -0.001
+      },
+      {
+        "name": "epa_off_ewm_diff",
+        "label": "Offense EPA/play (recent-weighted)",
+        "group": "Offense",
+        "value": -0.118,
+        "points": 1.296,
+        "favors": "LAC",
+        "home_value": -0.056,
+        "away_value": 0.062
+      },
+      {
+        "name": "margin_blend_diff",
+        "label": "Scoring margin (season blend)",
+        "group": "Team strength",
+        "value": -9.949,
+        "points": -1.113,
+        "favors": "KC",
+        "home_value": -4.471,
+        "away_value": 5.478
+      },
+      {
+        "name": "tz_shift",
+        "label": "Time zones the away team crossed eastward",
+        "group": "Travel",
+        "value": -2.0,
+        "points": 0.924,
+        "favors": "LAC"
+      },
+      {
+        "name": "margin_ewm_diff",
+        "label": "Scoring margin (recent-weighted)",
+        "group": "Team strength",
+        "value": -7.642,
+        "points": -0.785,
+        "favors": "KC",
+        "home_value": -3.075,
+        "away_value": 4.567
+      },
+      {
+        "name": "dome",
+        "label": "Indoor stadium",
+        "group": "Venue & situation",
+        "value": 1.0,
+        "points": -0.774,
+        "favors": "KC"
+      },
+      {
+        "name": "div_game",
+        "label": "Divisional game",
+        "group": "Venue & situation",
+        "value": 1.0,
+        "points": -0.523,
+        "favors": "KC"
+      },
+      {
+        "name": "h_qb_chg",
+        "label": "Home team changed QB",
+        "group": "Quarterback",
+        "value": 0.0,
+        "points": 0.453,
+        "favors": "LAC"
+      },
+      {
+        "name": "epa_def_blend_diff",
+        "label": "Defense EPA allowed/play (season blend)",
+        "group": "Defense",
+        "value": 0.081,
+        "points": -0.446,
+        "favors": "KC",
+        "home_value": 0.031,
+        "away_value": -0.05
+      },
+      {
+        "name": "epa_def_pass_ewm_diff",
+        "label": "Pass defense EPA allowed/play (recent-weighted)",
+        "group": "Defense",
+        "value": 0.082,
+        "points": 0.419,
+        "favors": "LAC",
+        "home_value": 0.071,
+        "away_value": -0.011
+      },
+      {
+        "name": "travel_k",
+        "label": "Away team travel distance (thousand miles)",
+        "group": "Travel",
+        "value": 1.367,
+        "points": -0.412,
+        "favors": "KC"
+      },
+      {
+        "name": "epa_off_blend_diff",
+        "label": "Offense EPA/play (season blend)",
+        "group": "Offense",
+        "value": -0.149,
+        "points": 0.41,
+        "favors": "LAC",
+        "home_value": -0.073,
+        "away_value": 0.077
+      },
+      {
+        "name": "epa_def_r8_diff",
+        "label": "Defense EPA allowed/play (last 8 games)",
+        "group": "Defense",
+        "value": 0.248,
+        "points": 0.381,
+        "favors": "LAC",
+        "home_value": 0.122,
+        "away_value": -0.126
+      },
+      {
+        "name": "grass",
+        "label": "Natural grass field",
+        "group": "Venue & situation",
+        "value": 0.0,
+        "points": 0.35,
+        "favors": "LAC"
+      },
+      {
+        "name": "epa_off_pass_ewm_diff",
+        "label": "Passing offense EPA/play (recent-weighted)",
+        "group": "Offense",
+        "value": -0.101,
+        "points": 0.335,
+        "favors": "LAC",
+        "home_value": -0.017,
+        "away_value": 0.084
+      },
+      {
+        "name": "epa_def_ewm_diff",
+        "label": "Defense EPA allowed/play (recent-weighted)",
+        "group": "Defense",
+        "value": 0.076,
+        "points": 0.316,
+        "favors": "LAC",
+        "home_value": 0.022,
+        "away_value": -0.055
+      },
+      {
+        "name": "epa_off_r8_diff",
+        "label": "Offense EPA/play (last 8 games)",
+        "group": "Offense",
+        "value": -0.096,
+        "points": -0.252,
+        "favors": "KC",
+        "home_value": -0.019,
+        "away_value": 0.076
+      },
+      {
+        "name": "a_qb_chg",
+        "label": "Away team changed QB",
+        "group": "Quarterback",
+        "value": 0.0,
+        "points": -0.219,
+        "favors": "KC"
+      },
+      {
+        "name": "epa_def_rush_ewm_diff",
+        "label": "Rush defense EPA allowed/play (recent-weighted)",
+        "group": "Defense",
+        "value": 0.078,
+        "points": -0.135,
+        "favors": "KC",
+        "home_value": -0.057,
+        "away_value": -0.134
+      },
+      {
+        "name": "home_bye",
+        "label": "Home team off a bye",
+        "group": "Rest & schedule",
+        "value": 0.0,
+        "points": 0.078,
+        "favors": "LAC"
+      },
+      {
+        "name": "away_short",
+        "label": "Away team on a short week",
+        "group": "Rest & schedule",
+        "value": 0.0,
+        "points": 0.068,
+        "favors": "LAC"
+      },
+      {
+        "name": "home_short",
+        "label": "Home team on a short week",
+        "group": "Rest & schedule",
+        "value": 0.0,
+        "points": 0.033,
+        "favors": "LAC"
+      },
+      {
+        "name": "rest_diff",
+        "label": "Rest days (home minus away)",
+        "group": "Rest & schedule",
+        "value": 0.0,
+        "points": 0.017,
+        "favors": "LAC"
+      },
+      {
+        "name": "neutral",
+        "label": "Neutral-site game",
+        "group": "Venue & situation",
+        "value": 0.0,
+        "points": 0.016,
+        "favors": "LAC"
+      },
+      {
+        "name": "west_early",
+        "label": "West-coast team, early body-clock kickoff",
+        "group": "Travel",
+        "value": 0.0,
+        "points": -0.013,
+        "favors": "KC"
+      },
+      {
+        "name": "away_bye",
+        "label": "Away team off a bye",
+        "group": "Rest & schedule",
+        "value": 0.0,
+        "points": -0.001,
+        "favors": "KC"
+      }
+    ]
+  },
+  "total_model": {
+    "predicted_total": 47.614,
+    "projected_score": {
+      "home": 20.151,
+      "away": 27.463
+    },
+    "range_50": [
+      37.607,
+      55.715
+    ],
+    "range_80": [
+      30.628,
+      65.124
+    ],
+    "typical_error_points": 13.513,
+    "uncertainty_basis": "walk-forward backtest, 3089 games",
+    "baseline_points": 45.686,
+    "groups": [
+      {
+        "group": "Quarterback",
+        "points": 2.004,
+        "effect": "raises total"
+      },
+      {
+        "group": "Scoring form",
+        "points": -1.503,
+        "effect": "lowers total"
+      },
+      {
+        "group": "Weather",
+        "points": 0.804,
+        "effect": "raises total"
+      },
+      {
+        "group": "Offense",
+        "points": 0.599,
+        "effect": "raises total"
+      },
+      {
+        "group": "Venue & situation",
+        "points": 0.45,
+        "effect": "raises total"
+      },
+      {
+        "group": "Defense",
+        "points": -0.236,
+        "effect": "lowers total"
+      },
+      {
+        "group": "Pace",
+        "points": -0.176,
+        "effect": "lowers total"
+      },
+      {
+        "group": "Rest & schedule",
+        "points": -0.014,
+        "effect": "lowers total"
+      }
+    ],
+    "top_drivers": [
+      {
+        "label": "Combined quarterback ratings",
+        "group": "Quarterback",
+        "effect": "raises total",
+        "points": 2.004
+      },
+      {
+        "label": "Expected points from both teams' scoring (season blend)",
+        "group": "Scoring form",
+        "effect": "lowers total",
+        "points": 1.061
+      },
+      {
+        "label": "Divisional game",
+        "group": "Venue & situation",
+        "effect": "lowers total",
+        "points": 0.723
+      },
+      {
+        "label": "Indoor stadium",
+        "group": "Venue & situation",
+        "effect": "raises total",
+        "points": 0.639
+      },
+      {
+        "label": "Natural grass field",
+        "group": "Venue & situation",
+        "effect": "raises total",
+        "points": 0.522
+      },
+      {
+        "label": "Wind x pass rate",
+        "group": "Weather",
+        "effect": "raises total",
+        "points": 0.507
+      }
+    ],
+    "features": [
+      {
+        "name": "qb_rating_sum",
+        "label": "Combined quarterback ratings",
+        "group": "Quarterback",
+        "value": 0.238,
+        "points": 2.004,
+        "effect": "raises total"
+      },
+      {
+        "name": "exp_total_blend",
+        "label": "Expected points from both teams' scoring (season blend)",
+        "group": "Scoring form",
+        "value": 41.91,
+        "points": -1.061,
+        "effect": "lowers total"
+      },
+      {
+        "name": "div_game",
+        "label": "Divisional game",
+        "group": "Venue & situation",
+        "value": 1.0,
+        "points": -0.723,
+        "effect": "lowers total"
+      },
+      {
+        "name": "dome",
+        "label": "Indoor stadium",
+        "group": "Venue & situation",
+        "value": 1.0,
+        "points": 0.639,
+        "effect": "raises total"
+      },
+      {
+        "name": "grass",
+        "label": "Natural grass field",
+        "group": "Venue & situation",
+        "value": 0.0,
+        "points": 0.522,
+        "effect": "raises total"
+      },
+      {
+        "name": "wind_x_pass",
+        "label": "Wind x pass rate",
+        "group": "Weather",
+        "value": 0.0,
+        "points": 0.507,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_off_sum_r8",
+        "label": "Combined offense EPA/play (last 8 games)",
+        "group": "Offense",
+        "value": 0.057,
+        "points": 0.424,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_def_pass_sum_ewm",
+        "label": "Combined pass defense EPA allowed/play",
+        "group": "Defense",
+        "value": 0.06,
+        "points": -0.414,
+        "effect": "lowers total"
+      },
+      {
+        "name": "plays_sum_ewm",
+        "label": "Combined plays per game (pace)",
+        "group": "Pace",
+        "value": 128.609,
+        "points": -0.278,
+        "effect": "lowers total"
+      },
+      {
+        "name": "wind_mph",
+        "label": "Wind speed",
+        "group": "Weather",
+        "value": 0.0,
+        "points": 0.237,
+        "effect": "raises total"
+      },
+      {
+        "name": "exp_total_r8",
+        "label": "Expected points from both teams' scoring (last 8 games)",
+        "group": "Scoring form",
+        "value": 43.625,
+        "points": -0.234,
+        "effect": "lowers total"
+      },
+      {
+        "name": "exp_total_ewm",
+        "label": "Expected points from both teams' scoring (recent-weighted)",
+        "group": "Scoring form",
+        "value": 41.74,
+        "points": -0.207,
+        "effect": "lowers total"
+      },
+      {
+        "name": "epa_def_sum_ewm",
+        "label": "Combined defense EPA allowed/play (recent-weighted)",
+        "group": "Defense",
+        "value": -0.033,
+        "points": 0.189,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_off_rush_sum_ewm",
+        "label": "Combined rushing offense EPA/play",
+        "group": "Offense",
+        "value": -0.131,
+        "points": 0.144,
+        "effect": "raises total"
+      },
+      {
+        "name": "pass_rate_avg_ewm",
+        "label": "Average pass rate",
+        "group": "Pace",
+        "value": 0.627,
+        "points": 0.102,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_def_sum_blend",
+        "label": "Combined defense EPA allowed/play (season blend)",
+        "group": "Defense",
+        "value": -0.02,
+        "points": -0.064,
+        "effect": "lowers total"
+      },
+      {
+        "name": "cold",
+        "label": "Cold (below 45F)",
+        "group": "Weather",
+        "value": 0.0,
+        "points": 0.059,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_def_rush_sum_ewm",
+        "label": "Combined rush defense EPA allowed/play",
+        "group": "Defense",
+        "value": -0.191,
+        "points": 0.043,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_off_pass_sum_ewm",
+        "label": "Combined passing offense EPA/play",
+        "group": "Offense",
+        "value": 0.066,
+        "points": 0.015,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_off_sum_ewm",
+        "label": "Combined offense EPA/play (recent-weighted)",
+        "group": "Offense",
+        "value": 0.006,
+        "points": 0.014,
+        "effect": "raises total"
+      },
+      {
+        "name": "short_any",
+        "label": "Teams on a short week",
+        "group": "Rest & schedule",
+        "value": 0.0,
+        "points": -0.014,
+        "effect": "lowers total"
+      },
+      {
+        "name": "neutral",
+        "label": "Neutral-site game",
+        "group": "Venue & situation",
+        "value": 0.0,
+        "points": 0.012,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_def_sum_r8",
+        "label": "Combined defense EPA allowed/play (last 8 games)",
+        "group": "Defense",
+        "value": -0.004,
+        "points": 0.01,
+        "effect": "raises total"
+      },
+      {
+        "name": "epa_off_sum_blend",
+        "label": "Combined offense EPA/play (season blend)",
+        "group": "Offense",
+        "value": 0.004,
+        "points": 0.001,
+        "effect": "raises total"
+      },
+      {
+        "name": "cold_x_pass",
+        "label": "Cold x pass rate",
+        "group": "Weather",
+        "value": 0.0,
+        "points": 0.001,
+        "effect": "raises total"
+      }
+    ],
+    "summary": "Model projects 47.6 total points (LAC 20, KC 27). Biggest factors: Combined quarterback ratings (raises total 2.0), Expected points from both teams' scoring (season blend) (lowers total 1.1), Divisional game (lowers total 0.7). The baseline of 45.7 is the typical NFL total in the training data."
+  },
+  "quarterbacks": {
+    "assumed": true,
+    "home": {
+      "name": "J.Herbert",
+      "rating": 0.052,
+      "changed_from_last_game": false
+    },
+    "away": {
+      "name": "P.Mahomes",
+      "rating": 0.186,
+      "changed_from_last_game": false
+    }
+  },
+  "team_form": {
+    "home": {
+      "games_played": 15,
+      "record": "3-12",
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "points_per_game": {
+        "scored": 18.267,
+        "allowed": 26.0,
+        "scored_last5": 21.2,
+        "allowed_last5": 24.8,
+        "avg_margin": -7.733
+      },
+      "at_this_venue": {
+        "venue": "home",
+        "games": 7,
+        "record": "0-7",
+        "scored": 17.429,
+        "allowed": 30.286
+      }
+    },
+    "away": {
+      "games_played": 15,
+      "record": "10-5",
+      "streak": {
+        "type": "W",
+        "length": 1,
+        "display": "W1"
+      },
+      "points_per_game": {
+        "scored": 23.867,
+        "allowed": 16.533,
+        "scored_last5": 17.4,
+        "allowed_last5": 17.0,
+        "avg_margin": 7.333
+      },
+      "at_this_venue": {
+        "venue": "away",
+        "games": 8,
+        "record": "4-4",
+        "scored": 20.375,
+        "allowed": 18.875
+      }
+    }
+  },
+  "qb_what_if": {
+    "note": "Approximate: swaps only the quarterback rating and the model's QB-change flag (a new starter counts as a change). Team offense and defense form stay as they are. A positive margin change favors the home team.",
+    "base": {
+      "predicted_margin_home": -7.312,
+      "win_prob_home": 0.246
+    },
+    "home": [
+      {
+        "team": "LAC",
+        "qb": "D.Uiagalelei",
+        "rating": -0.058,
+        "rating_change": -0.111,
+        "is_replacement_level": false,
+        "predicted_margin_home": -12.513,
+        "margin_change": -5.201,
+        "win_prob_home": 0.138
+      },
+      {
+        "team": "LAC",
+        "qb": "T.Harris",
+        "rating": -0.003,
+        "rating_change": -0.055,
+        "is_replacement_level": false,
+        "predicted_margin_home": -11.583,
+        "margin_change": -4.271,
+        "win_prob_home": 0.155
+      },
+      {
+        "team": "LAC",
+        "qb": "Replacement-level QB",
+        "rating": -0.137,
+        "rating_change": -0.189,
+        "is_replacement_level": true,
+        "predicted_margin_home": -13.83,
+        "margin_change": -6.518,
+        "win_prob_home": 0.116
+      }
+    ],
+    "away": [
+      {
+        "team": "KC",
+        "qb": "J.Fields",
+        "rating": -0.13,
+        "rating_change": -0.316,
+        "is_replacement_level": false,
+        "predicted_margin_home": -0.178,
+        "margin_change": 7.134,
+        "win_prob_home": 0.48
+      },
+      {
+        "team": "KC",
+        "qb": "Replacement-level QB",
+        "rating": -0.137,
+        "rating_change": -0.323,
+        "is_replacement_level": true,
+        "predicted_margin_home": -0.068,
+        "margin_change": 7.244,
+        "win_prob_home": 0.484
+      }
+    ]
+  },
+  "team_comparison": {
+    "home": [
+      {
+        "stat": "elo",
+        "label": "Elo rating",
+        "value": 1388.605,
+        "rank": 25,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "margin_ewm",
+        "label": "Scoring margin (recent form)",
+        "value": -3.075,
+        "rank": 25,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "epa_off_ewm",
+        "label": "Offense EPA/play",
+        "value": -0.056,
+        "rank": 24,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "epa_def_ewm",
+        "label": "Defense EPA allowed/play (lower is better)",
+        "value": 0.022,
+        "rank": 20,
+        "of": 32,
+        "higher_is_better": false
+      },
+      {
+        "stat": "epa_off_pass_ewm",
+        "label": "Passing offense EPA/play",
+        "value": -0.017,
+        "rank": 22,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "epa_def_pass_ewm",
+        "label": "Pass defense EPA allowed/play (lower is better)",
+        "value": 0.071,
+        "rank": 22,
+        "of": 32,
+        "higher_is_better": false
+      },
+      {
+        "stat": "epa_off_rush_ewm",
+        "label": "Rushing offense EPA/play",
+        "value": -0.13,
+        "rank": 30,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "epa_def_rush_ewm",
+        "label": "Rush defense EPA allowed/play (lower is better)",
+        "value": -0.057,
+        "rank": 16,
+        "of": 32,
+        "higher_is_better": false
+      },
+      {
+        "stat": "qb_rating",
+        "label": "Quarterback rating (EPA/dropback)",
+        "value": 0.052,
+        "rank": 10,
+        "of": 32,
+        "higher_is_better": true
+      }
+    ],
+    "away": [
+      {
+        "stat": "elo",
+        "label": "Elo rating",
+        "value": 1604.297,
+        "rank": 8,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "margin_ewm",
+        "label": "Scoring margin (recent form)",
+        "value": 4.567,
+        "rank": 7,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "epa_off_ewm",
+        "label": "Offense EPA/play",
+        "value": 0.062,
+        "rank": 10,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "epa_def_ewm",
+        "label": "Defense EPA allowed/play (lower is better)",
+        "value": -0.055,
+        "rank": 5,
+        "of": 32,
+        "higher_is_better": false
+      },
+      {
+        "stat": "epa_off_pass_ewm",
+        "label": "Passing offense EPA/play",
+        "value": 0.084,
+        "rank": 11,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "epa_def_pass_ewm",
+        "label": "Pass defense EPA allowed/play (lower is better)",
+        "value": -0.011,
+        "rank": 8,
+        "of": 32,
+        "higher_is_better": false
+      },
+      {
+        "stat": "epa_off_rush_ewm",
+        "label": "Rushing offense EPA/play",
+        "value": -0.001,
+        "rank": 8,
+        "of": 32,
+        "higher_is_better": true
+      },
+      {
+        "stat": "epa_def_rush_ewm",
+        "label": "Rush defense EPA allowed/play (lower is better)",
+        "value": -0.134,
+        "rank": 3,
+        "of": 32,
+        "higher_is_better": false
+      },
+      {
+        "stat": "qb_rating",
+        "label": "Quarterback rating (EPA/dropback)",
+        "value": 0.186,
+        "rank": 2,
+        "of": 32,
+        "higher_is_better": true
+      }
+    ]
+  },
+  "matchup_edges": [
+    {
+      "matchup": "LAC passing offense vs KC passing defense",
+      "kind": "passing",
+      "offense_team": "LAC",
+      "defense_team": "KC",
+      "offense_rank": 22,
+      "defense_rank": 8,
+      "rank_gap": -14,
+      "advantage": "defense",
+      "advantage_team": "KC"
+    },
+    {
+      "matchup": "KC passing offense vs LAC passing defense",
+      "kind": "passing",
+      "offense_team": "KC",
+      "defense_team": "LAC",
+      "offense_rank": 11,
+      "defense_rank": 22,
+      "rank_gap": 11,
+      "advantage": "offense",
+      "advantage_team": "KC"
+    },
+    {
+      "matchup": "LAC rushing offense vs KC rushing defense",
+      "kind": "rushing",
+      "offense_team": "LAC",
+      "defense_team": "KC",
+      "offense_rank": 30,
+      "defense_rank": 3,
+      "rank_gap": -27,
+      "advantage": "defense",
+      "advantage_team": "KC"
+    },
+    {
+      "matchup": "KC rushing offense vs LAC rushing defense",
+      "kind": "rushing",
+      "offense_team": "KC",
+      "defense_team": "LAC",
+      "offense_rank": 8,
+      "defense_rank": 16,
+      "rank_gap": 8,
+      "advantage": "offense",
+      "advantage_team": "KC"
+    }
+  ],
+  "injuries": {
+    "status": "listed",
+    "source": "nflverse injury reports",
+    "home": [
+      {
+        "name": "Isaiah World",
+        "position": "T",
+        "status": null,
+        "injury": null,
+        "practice": "Limited Participation in Practice",
+        "updated": null
+      },
+      {
+        "name": "Tony Jefferson",
+        "position": "S",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      },
+      {
+        "name": "Khalil Mack",
+        "position": "DE",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      },
+      {
+        "name": "Dalvin Tomlinson",
+        "position": "DT",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      },
+      {
+        "name": "Teair Tart",
+        "position": "DT",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      },
+      {
+        "name": "Deane Leonard",
+        "position": "CB",
+        "status": null,
+        "injury": null,
+        "practice": "Limited Participation in Practice",
+        "updated": null
+      },
+      {
+        "name": "Daiyan Henley",
+        "position": "LB",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      },
+      {
+        "name": "David Njoku",
+        "position": "TE",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      },
+      {
+        "name": "Tre Harris",
+        "position": "WR",
+        "status": null,
+        "injury": null,
+        "practice": "Limited Participation in Practice",
+        "updated": null
+      }
+    ],
+    "away": [
+      {
+        "name": "L'Jarius Sneed",
+        "position": "CB",
+        "status": null,
+        "injury": null,
+        "practice": "Limited Participation in Practice",
+        "updated": null
+      },
+      {
+        "name": "Felix Anudike-Uzomah",
+        "position": "DE",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      },
+      {
+        "name": "Omarr Norman-Lott",
+        "position": "DT",
+        "status": null,
+        "injury": null,
+        "practice": "Limited Participation in Practice",
+        "updated": null
+      },
+      {
+        "name": "Jadon Canady",
+        "position": "CB",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      },
+      {
+        "name": "Xavier Worthy",
+        "position": "WR",
+        "status": null,
+        "injury": null,
+        "practice": "Did Not Participate In Practice",
+        "updated": null
+      }
+    ],
+    "qb_listed": false
+  },
+  "weather": {
+    "stadium": "SoFi Stadium",
+    "roof": "dome",
+    "surface": "matrixturf",
+    "indoors": true,
+    "source": "indoors",
+    "temp_f": null,
+    "wind_mph": null,
+    "precip_chance_pct": null,
+    "summary": null,
+    "forecast_updated": null,
+    "used_by_total_model": {
+      "wind_mph": 0.0,
+      "cold": 0.0
+    },
+    "used_by_spread_model": false,
+    "note": "Weather is shown for context and feeds only the over/under model, not the spread model."
+  },
+  "schedule_spots": {
+    "home": {
+      "rest_days": 6,
+      "off_bye": false,
+      "short_week": false
+    },
+    "away": {
+      "rest_days": 6,
+      "off_bye": false,
+      "short_week": false
+    },
+    "away_travel_miles": 1366.914,
+    "time_zones_crossed_east": -2.0,
+    "west_coast_early_body_clock": false
+  },
+  "history": {
+    "home_recent": [
+      {
+        "date": "2026-12-27",
+        "opponent": "MIA",
+        "home_away": "away",
+        "points_for": 22.0,
+        "points_against": 20.0,
+        "result": "W",
+        "epa_off": 0.033,
+        "epa_def": -0.099,
+        "team_spread": -4.5,
+        "ats": "L",
+        "total_line": 42.5,
+        "total_points": 42.0,
+        "ou": "U"
+      },
+      {
+        "date": "2026-12-17",
+        "opponent": "SF",
+        "home_away": "home",
+        "points_for": 21.0,
+        "points_against": 31.0,
+        "result": "L",
+        "epa_off": -0.23,
+        "epa_def": 0.368,
+        "team_spread": 9.5,
+        "ats": "L",
+        "total_line": 50.5,
+        "total_points": 52.0,
+        "ou": "O"
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "LV",
+        "home_away": "away",
+        "points_for": 41.0,
+        "points_against": 18.0,
+        "result": "W",
+        "epa_off": 0.369,
+        "epa_def": -0.046,
+        "team_spread": 3.0,
+        "ats": "W",
+        "total_line": 43.5,
+        "total_points": 59.0,
+        "ou": "O"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "TB",
+        "home_away": "away",
+        "points_for": 12.0,
+        "points_against": 20.0,
+        "result": "L",
+        "epa_off": -0.061,
+        "epa_def": 0.068,
+        "team_spread": 6.0,
+        "ats": "L",
+        "total_line": 41.5,
+        "total_points": 32.0,
+        "ou": "U"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "NE",
+        "home_away": "home",
+        "points_for": 10.0,
+        "points_against": 35.0,
+        "result": "L",
+        "epa_off": -0.243,
+        "epa_def": 0.177,
+        "team_spread": 3.0,
+        "ats": "L",
+        "total_line": 36.5,
+        "total_points": 45.0,
+        "ou": "O"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-27",
+        "opponent": "SF",
+        "home_away": "home",
+        "points_for": 20.0,
+        "points_against": 9.0,
+        "result": "W",
+        "epa_off": -0.012,
+        "epa_def": -0.168,
+        "team_spread": 1.5,
+        "ats": "W",
+        "total_line": 47.5,
+        "total_points": 29.0,
+        "ou": "U"
+      },
+      {
+        "date": "2026-12-21",
+        "opponent": "NE",
+        "home_away": "home",
+        "points_for": 20.0,
+        "points_against": 23.0,
+        "result": "L",
+        "epa_off": -0.075,
+        "epa_def": 0.001,
+        "team_spread": -10.5,
+        "ats": "L",
+        "total_line": 36.5,
+        "total_points": 43.0,
+        "ou": "O"
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "CIN",
+        "home_away": "away",
+        "points_for": 20.0,
+        "points_against": 30.0,
+        "result": "L",
+        "epa_off": 0.092,
+        "epa_def": 0.05,
+        "team_spread": -2.5,
+        "ats": "L",
+        "total_line": 49.5,
+        "total_points": 50.0,
+        "ou": "O"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent": "LA",
+        "home_away": "away",
+        "points_for": 17.0,
+        "points_against": 10.0,
+        "result": "W",
+        "epa_off": 0.082,
+        "epa_def": -0.07,
+        "team_spread": 1.5,
+        "ats": "W",
+        "total_line": 43.5,
+        "total_points": 27.0,
+        "ou": "U"
+      },
+      {
+        "date": "2026-11-26",
+        "opponent": "BUF",
+        "home_away": "away",
+        "points_for": 10.0,
+        "points_against": 13.0,
+        "result": "L",
+        "epa_off": -0.07,
+        "epa_def": -0.132,
+        "team_spread": 3.0,
+        "ats": "P",
+        "total_line": 46.5,
+        "total_points": 23.0,
+        "ou": "U"
+      }
+    ],
+    "head_to_head": [
+      {
+        "date": "2026-10-18",
+        "home": "KC",
+        "away": "LAC",
+        "home_score": 22.0,
+        "away_score": 6.0,
+        "total_points": 28.0,
+        "winner": "KC",
+        "favorite_team": "KC",
+        "favorite_spread": 7.5,
+        "spread_home": 7.5,
+        "home_ats": "W",
+        "total_line": 41.5,
+        "ou": "U"
+      },
+      {
+        "date": "2025-12-14",
+        "home": "KC",
+        "away": "LAC",
+        "home_score": 13.0,
+        "away_score": 16.0,
+        "total_points": 29.0,
+        "winner": "LAC",
+        "favorite_team": "KC",
+        "favorite_spread": 5.5,
+        "spread_home": 5.5,
+        "home_ats": "L",
+        "total_line": 41.5,
+        "ou": "U"
+      },
+      {
+        "date": "2025-09-05",
+        "home": "LAC",
+        "away": "KC",
+        "home_score": 27.0,
+        "away_score": 21.0,
+        "total_points": 48.0,
+        "winner": "LAC",
+        "favorite_team": "KC",
+        "favorite_spread": 3.0,
+        "spread_home": -3.0,
+        "home_ats": "W",
+        "total_line": 47.5,
+        "ou": "O"
+      },
+      {
+        "date": "2024-12-08",
+        "home": "KC",
+        "away": "LAC",
+        "home_score": 19.0,
+        "away_score": 17.0,
+        "total_points": 36.0,
+        "winner": "KC",
+        "favorite_team": "KC",
+        "favorite_spread": 5.0,
+        "spread_home": 5.0,
+        "home_ats": "L",
+        "total_line": 43.5,
+        "ou": "U"
+      },
+      {
+        "date": "2024-09-29",
+        "home": "LAC",
+        "away": "KC",
+        "home_score": 10.0,
+        "away_score": 17.0,
+        "total_points": 27.0,
+        "winner": "KC",
+        "favorite_team": "KC",
+        "favorite_spread": 7.5,
+        "spread_home": -7.5,
+        "home_ats": "W",
+        "total_line": 41.5,
+        "ou": "U"
+      }
+    ]
+  },
+  "sections": {
+    "betting": {
+      "available": true,
+      "note": null,
+      "home": {
+        "last5": [
+          {
+            "date": "2026-12-27",
+            "season": 2026,
+            "week": 16,
+            "opponent": "MIA",
+            "home_away": "away",
+            "points_for": 22.0,
+            "points_against": 20.0,
+            "result": "W",
+            "team_spread": -4.5,
+            "ats": "L",
+            "cover_margin": -2.5,
+            "total_line": 42.5,
+            "total_points": 42.0,
+            "ou": "U"
+          },
+          {
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "opponent": "SF",
+            "home_away": "home",
+            "points_for": 21.0,
+            "points_against": 31.0,
+            "result": "L",
+            "team_spread": 9.5,
+            "ats": "L",
+            "cover_margin": -0.5,
+            "total_line": 50.5,
+            "total_points": 52.0,
+            "ou": "O"
+          },
+          {
+            "date": "2026-12-13",
+            "season": 2026,
+            "week": 14,
+            "opponent": "LV",
+            "home_away": "away",
+            "points_for": 41.0,
+            "points_against": 18.0,
+            "result": "W",
+            "team_spread": 3.0,
+            "ats": "W",
+            "cover_margin": 26.0,
+            "total_line": 43.5,
+            "total_points": 59.0,
+            "ou": "O"
+          },
+          {
+            "date": "2026-12-06",
+            "season": 2026,
+            "week": 13,
+            "opponent": "TB",
+            "home_away": "away",
+            "points_for": 12.0,
+            "points_against": 20.0,
+            "result": "L",
+            "team_spread": 6.0,
+            "ats": "L",
+            "cover_margin": -2.0,
+            "total_line": 41.5,
+            "total_points": 32.0,
+            "ou": "U"
+          },
+          {
+            "date": "2026-11-29",
+            "season": 2026,
+            "week": 12,
+            "opponent": "NE",
+            "home_away": "home",
+            "points_for": 10.0,
+            "points_against": 35.0,
+            "result": "L",
+            "team_spread": 3.0,
+            "ats": "L",
+            "cover_margin": -22.0,
+            "total_line": 36.5,
+            "total_points": 45.0,
+            "ou": "O"
+          }
+        ],
+        "ats": {
+          "season": {
+            "record": "2-12-1",
+            "covered": 2,
+            "failed": 12,
+            "pushed": 1,
+            "games": 15,
+            "cover_pct": 0.143
+          },
+          "last5": {
+            "record": "1-4",
+            "covered": 1,
+            "failed": 4,
+            "pushed": 0,
+            "games": 5,
+            "cover_pct": 0.2
+          },
+          "venue": {
+            "venue": "home",
+            "record": "0-7",
+            "covered": 0,
+            "failed": 7,
+            "pushed": 0,
+            "games": 7,
+            "cover_pct": 0.0
+          },
+          "streak": {
+            "type": "L",
+            "length": 2,
+            "display": "L2"
+          },
+          "avg_cover_margin": -5.033,
+          "role": {
+            "role": "underdog",
+            "record": "2-8-1",
+            "covered": 2,
+            "failed": 8,
+            "pushed": 1,
+            "games": 11,
+            "cover_pct": 0.2
+          }
+        },
+        "over_under": {
+          "season": {
+            "record": "7-8",
+            "overs": 7,
+            "unders": 8,
+            "pushes": 0,
+            "games": 15,
+            "over_pct": 0.467
+          },
+          "last5": {
+            "record": "3-2",
+            "overs": 3,
+            "unders": 2,
+            "pushes": 0,
+            "games": 5,
+            "over_pct": 0.6
+          },
+          "venue": {
+            "venue": "home",
+            "record": "4-3",
+            "overs": 4,
+            "unders": 3,
+            "pushes": 0,
+            "games": 7,
+            "over_pct": 0.571
+          },
+          "streak": {
+            "type": "U",
+            "length": 1,
+            "display": "U1"
+          },
+          "avg_game_total": 44.267,
+          "avg_posted_total": 43.5
+        }
+      },
+      "away": {
+        "last5": [
+          {
+            "date": "2026-12-27",
+            "season": 2026,
+            "week": 16,
+            "opponent": "SF",
+            "home_away": "home",
+            "points_for": 20.0,
+            "points_against": 9.0,
+            "result": "W",
+            "team_spread": 1.5,
+            "ats": "W",
+            "cover_margin": 12.5,
+            "total_line": 47.5,
+            "total_points": 29.0,
+            "ou": "U"
+          },
+          {
+            "date": "2026-12-21",
+            "season": 2026,
+            "week": 15,
+            "opponent": "NE",
+            "home_away": "home",
+            "points_for": 20.0,
+            "points_against": 23.0,
+            "result": "L",
+            "team_spread": -10.5,
+            "ats": "L",
+            "cover_margin": -13.5,
+            "total_line": 36.5,
+            "total_points": 43.0,
+            "ou": "O"
+          },
+          {
+            "date": "2026-12-13",
+            "season": 2026,
+            "week": 14,
+            "opponent": "CIN",
+            "home_away": "away",
+            "points_for": 20.0,
+            "points_against": 30.0,
+            "result": "L",
+            "team_spread": -2.5,
+            "ats": "L",
+            "cover_margin": -12.5,
+            "total_line": 49.5,
+            "total_points": 50.0,
+            "ou": "O"
+          },
+          {
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "opponent": "LA",
+            "home_away": "away",
+            "points_for": 17.0,
+            "points_against": 10.0,
+            "result": "W",
+            "team_spread": 1.5,
+            "ats": "W",
+            "cover_margin": 8.5,
+            "total_line": 43.5,
+            "total_points": 27.0,
+            "ou": "U"
+          },
+          {
+            "date": "2026-11-26",
+            "season": 2026,
+            "week": 12,
+            "opponent": "BUF",
+            "home_away": "away",
+            "points_for": 10.0,
+            "points_against": 13.0,
+            "result": "L",
+            "team_spread": 3.0,
+            "ats": "P",
+            "cover_margin": 0.0,
+            "total_line": 46.5,
+            "total_points": 23.0,
+            "ou": "U"
+          }
+        ],
+        "ats": {
+          "season": {
+            "record": "8-6-1",
+            "covered": 8,
+            "failed": 6,
+            "pushed": 1,
+            "games": 15,
+            "cover_pct": 0.571
+          },
+          "last5": {
+            "record": "2-2-1",
+            "covered": 2,
+            "failed": 2,
+            "pushed": 1,
+            "games": 5,
+            "cover_pct": 0.5
+          },
+          "venue": {
+            "venue": "away",
+            "record": "3-4-1",
+            "covered": 3,
+            "failed": 4,
+            "pushed": 1,
+            "games": 8,
+            "cover_pct": 0.429
+          },
+          "streak": {
+            "type": "W",
+            "length": 1,
+            "display": "W1"
+          },
+          "avg_cover_margin": 3.267,
+          "role": {
+            "role": "favorite",
+            "record": "6-4",
+            "covered": 6,
+            "failed": 4,
+            "pushed": 0,
+            "games": 10,
+            "cover_pct": 0.6
+          }
+        },
+        "over_under": {
+          "season": {
+            "record": "7-8",
+            "overs": 7,
+            "unders": 8,
+            "pushes": 0,
+            "games": 15,
+            "over_pct": 0.467
+          },
+          "last5": {
+            "record": "2-3",
+            "overs": 2,
+            "unders": 3,
+            "pushes": 0,
+            "games": 5,
+            "over_pct": 0.4
+          },
+          "venue": {
+            "venue": "away",
+            "record": "4-4",
+            "overs": 4,
+            "unders": 4,
+            "pushes": 0,
+            "games": 8,
+            "over_pct": 0.5
+          },
+          "streak": {
+            "type": "U",
+            "length": 1,
+            "display": "U1"
+          },
+          "avg_game_total": 40.4,
+          "avg_posted_total": 44.5
+        }
+      }
+    },
+    "scoring": {
+      "home": {
+        "season": {
+          "games": 15,
+          "ppg_for": 18.267,
+          "ppg_against": 26.0,
+          "avg_total": 44.267,
+          "plays_pg": 64.333,
+          "pass_rate": 0.611
+        },
+        "last5": {
+          "games": 5,
+          "ppg_for": 21.2,
+          "ppg_against": 24.8,
+          "avg_total": 46.0,
+          "plays_pg": 64.0,
+          "pass_rate": 0.65
+        },
+        "ppg_for_rank": 29,
+        "ppg_against_rank": 25,
+        "of": 32,
+        "over_share": {
+          "record": "7-8",
+          "over_pct": 0.467,
+          "games": 15,
+          "avg_game_total": 44.267,
+          "avg_posted_total": 43.5
+        }
+      },
+      "away": {
+        "season": {
+          "games": 15,
+          "ppg_for": 23.867,
+          "ppg_against": 16.533,
+          "avg_total": 40.4,
+          "plays_pg": 63.533,
+          "pass_rate": 0.605
+        },
+        "last5": {
+          "games": 5,
+          "ppg_for": 17.4,
+          "ppg_against": 17.0,
+          "avg_total": 34.4,
+          "plays_pg": 63.4,
+          "pass_rate": 0.609
+        },
+        "ppg_for_rank": 10,
+        "ppg_against_rank": 3,
+        "of": 32,
+        "over_share": {
+          "record": "7-8",
+          "over_pct": 0.467,
+          "games": 15,
+          "avg_game_total": 40.4,
+          "avg_posted_total": 44.5
+        }
+      }
+    },
+    "rankings": {
+      "counting_stats_available": false,
+      "home": {
+        "categories": {
+          "passing_offense": {
+            "rank": 22,
+            "of": 32,
+            "value": -0.017,
+            "last8_rank": 22
+          },
+          "passing_defense": {
+            "rank": 22,
+            "of": 32,
+            "value": 0.071,
+            "last8_rank": 28
+          },
+          "rushing_offense": {
+            "rank": 30,
+            "of": 32,
+            "value": -0.13,
+            "last8_rank": 26
+          },
+          "rushing_defense": {
+            "rank": 16,
+            "of": 32,
+            "value": -0.057,
+            "last8_rank": 12
+          },
+          "offense": {
+            "rank": 24,
+            "of": 32,
+            "value": -0.056,
+            "last8_rank": 20
+          },
+          "defense": {
+            "rank": 20,
+            "of": 32,
+            "value": 0.022,
+            "last8_rank": 27
+          }
+        },
+        "stats": null
+      },
+      "away": {
+        "categories": {
+          "passing_offense": {
+            "rank": 11,
+            "of": 32,
+            "value": 0.084,
+            "last8_rank": 11
+          },
+          "passing_defense": {
+            "rank": 8,
+            "of": 32,
+            "value": -0.011,
+            "last8_rank": 2
+          },
+          "rushing_offense": {
+            "rank": 8,
+            "of": 32,
+            "value": -0.001,
+            "last8_rank": 13
+          },
+          "rushing_defense": {
+            "rank": 3,
+            "of": 32,
+            "value": -0.134,
+            "last8_rank": 2
+          },
+          "offense": {
+            "rank": 10,
+            "of": 32,
+            "value": 0.062,
+            "last8_rank": 9
+          },
+          "defense": {
+            "rank": 5,
+            "of": 32,
+            "value": -0.055,
+            "last8_rank": 1
+          }
+        },
+        "stats": null
+      }
+    },
+    "situation": {
+      "game": {
+        "divisional": true,
+        "rematch": {
+          "date": "2026-10-18",
+          "home": "KC",
+          "away": "LAC",
+          "home_score": 22.0,
+          "away_score": 6.0,
+          "winner": "KC"
+        },
+        "conditions_today": {
+          "indoors": true,
+          "cold": false,
+          "windy": false
+        },
+        "neutral_site": false,
+        "playoff_implications": true,
+        "playoff_note": "Playoff picture uses a simple tiebreak (win %, then point margin); real tiebreakers are more involved."
+      },
+      "away_travel_miles": 1366.914,
+      "time_zones_crossed_east": -2.0,
+      "west_coast_early_body_clock": false,
+      "home": {
+        "rest_days": 6,
+        "off_bye": false,
+        "short_week": false,
+        "rest_label": "Normal week (6 days)",
+        "records": {
+          "indoors": {
+            "label": "In domes / closed roofs",
+            "games": 31,
+            "record": "16-15",
+            "ats": "17-14"
+          },
+          "cold": {
+            "label": "In the cold (40\u00b0F or colder)",
+            "games": 1,
+            "record": "1-0",
+            "ats": "1-0"
+          },
+          "windy": {
+            "label": "In the wind (15+ mph)",
+            "games": 0,
+            "record": "0-0",
+            "ats": "0-0"
+          }
+        },
+        "playoff": {
+          "available": true,
+          "label": "Long shot (5 games back)",
+          "seed": null,
+          "games_back": 5.0,
+          "division_leader": false,
+          "in_push": false
+        }
+      },
+      "away": {
+        "rest_days": 6,
+        "off_bye": false,
+        "short_week": false,
+        "rest_label": "Normal week (6 days)",
+        "records": {
+          "indoors": {
+            "label": "In domes / closed roofs",
+            "games": 9,
+            "record": "6-3",
+            "ats": "3-6"
+          },
+          "cold": {
+            "label": "In the cold (40\u00b0F or colder)",
+            "games": 6,
+            "record": "4-2",
+            "ats": "3-3"
+          },
+          "windy": {
+            "label": "In the wind (15+ mph)",
+            "games": 1,
+            "record": "1-0",
+            "ats": "1-0"
+          }
+        },
+        "playoff": {
+          "available": true,
+          "label": "Holding a wild-card spot (No. 5 seed)",
+          "seed": 5,
+          "games_back": 0.0,
+          "division_leader": false,
+          "in_push": true
+        }
+      }
+    },
+    "people": {
+      "home": {
+        "starter": {
+          "name": "J.Herbert",
+          "rating": 0.052,
+          "changed_from_last_game": false,
+          "assumed": true
+        },
+        "backup": {
+          "name": "D.Uiagalelei",
+          "rating": -0.058
+        },
+        "injuries": [
+          {
+            "name": "Isaiah World",
+            "position": "T",
+            "status": null,
+            "injury": null,
+            "practice": "Limited Participation in Practice",
+            "updated": null
+          },
+          {
+            "name": "Tony Jefferson",
+            "position": "S",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          },
+          {
+            "name": "Khalil Mack",
+            "position": "DE",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          },
+          {
+            "name": "Dalvin Tomlinson",
+            "position": "DT",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          },
+          {
+            "name": "Teair Tart",
+            "position": "DT",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          },
+          {
+            "name": "Deane Leonard",
+            "position": "CB",
+            "status": null,
+            "injury": null,
+            "practice": "Limited Participation in Practice",
+            "updated": null
+          },
+          {
+            "name": "Daiyan Henley",
+            "position": "LB",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          },
+          {
+            "name": "David Njoku",
+            "position": "TE",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          },
+          {
+            "name": "Tre Harris",
+            "position": "WR",
+            "status": null,
+            "injury": null,
+            "practice": "Limited Participation in Practice",
+            "updated": null
+          }
+        ]
+      },
+      "away": {
+        "starter": {
+          "name": "P.Mahomes",
+          "rating": 0.186,
+          "changed_from_last_game": false,
+          "assumed": true
+        },
+        "backup": {
+          "name": "J.Fields",
+          "rating": -0.13
+        },
+        "injuries": [
+          {
+            "name": "L'Jarius Sneed",
+            "position": "CB",
+            "status": null,
+            "injury": null,
+            "practice": "Limited Participation in Practice",
+            "updated": null
+          },
+          {
+            "name": "Felix Anudike-Uzomah",
+            "position": "DE",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          },
+          {
+            "name": "Omarr Norman-Lott",
+            "position": "DT",
+            "status": null,
+            "injury": null,
+            "practice": "Limited Participation in Practice",
+            "updated": null
+          },
+          {
+            "name": "Jadon Canady",
+            "position": "CB",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          },
+          {
+            "name": "Xavier Worthy",
+            "position": "WR",
+            "status": null,
+            "injury": null,
+            "practice": "Did Not Participate In Practice",
+            "updated": null
+          }
+        ]
+      },
+      "meetings": [
+        {
+          "date": "2026-10-18",
+          "home": "KC",
+          "away": "LAC",
+          "home_score": 22.0,
+          "away_score": 6.0,
+          "total_points": 28.0,
+          "winner": "KC",
+          "favorite_team": "KC",
+          "favorite_spread": 7.5,
+          "spread_home": 7.5,
+          "home_ats": "W",
+          "total_line": 41.5,
+          "ou": "U"
+        },
+        {
+          "date": "2025-12-14",
+          "home": "KC",
+          "away": "LAC",
+          "home_score": 13.0,
+          "away_score": 16.0,
+          "total_points": 29.0,
+          "winner": "LAC",
+          "favorite_team": "KC",
+          "favorite_spread": 5.5,
+          "spread_home": 5.5,
+          "home_ats": "L",
+          "total_line": 41.5,
+          "ou": "U"
+        },
+        {
+          "date": "2025-09-05",
+          "home": "LAC",
+          "away": "KC",
+          "home_score": 27.0,
+          "away_score": 21.0,
+          "total_points": 48.0,
+          "winner": "LAC",
+          "favorite_team": "KC",
+          "favorite_spread": 3.0,
+          "spread_home": -3.0,
+          "home_ats": "W",
+          "total_line": 47.5,
+          "ou": "O"
+        }
+      ],
+      "meetings_note": "Regular-season games only, newest first.",
+      "referee": null,
+      "referee_note": "Referee crew not assigned yet (usually posted midweek)."
+    }
+  },
+  "model_blind_spots": [
+    "Injuries and inactives (shown for context only; they do not change the prediction)",
+    "Confirmed starting quarterbacks (the model assumes each team starts its last game's starter)",
+    "Depth charts, snap counts and coaching changes",
+    "Betting market movement and public betting trends"
+  ],
+  "notes": [
+    "Starting quarterbacks are assumed to be each team's last starter."
+  ],
+  "market": {
+    "spread_home": -7.5,
+    "moneyline_home": 324.0,
+    "moneyline_away": -412.0,
+    "win_prob_home": 0.227,
+    "model_margin_minus_spread": 0.188,
+    "favorite": "KC",
+    "favorite_spread": 7.5,
+    "total_line": 44.5,
+    "model_total_minus_line": 3.114,
+    "total_lean": "over"
+  },
+  "betting_trends": {
+    "home": {
+      "ats": {
+        "season": {
+          "record": "2-12-1",
+          "covered": 2,
+          "failed": 12,
+          "pushed": 1,
+          "games": 15,
+          "cover_pct": 0.143
+        },
+        "last5": {
+          "record": "1-4",
+          "covered": 1,
+          "failed": 4,
+          "pushed": 0,
+          "games": 5,
+          "cover_pct": 0.2
+        },
+        "venue": {
+          "venue": "home",
+          "record": "0-7",
+          "covered": 0,
+          "failed": 7,
+          "pushed": 0,
+          "games": 7,
+          "cover_pct": 0.0
+        },
+        "streak": {
+          "type": "L",
+          "length": 2,
+          "display": "L2"
+        },
+        "avg_cover_margin": -5.033,
+        "role": {
+          "role": "underdog",
+          "record": "2-8-1",
+          "covered": 2,
+          "failed": 8,
+          "pushed": 1,
+          "games": 11,
+          "cover_pct": 0.2
+        }
+      },
+      "over_under": {
+        "season": {
+          "record": "7-8",
+          "overs": 7,
+          "unders": 8,
+          "pushes": 0,
+          "games": 15,
+          "over_pct": 0.467
+        },
+        "last5": {
+          "record": "3-2",
+          "overs": 3,
+          "unders": 2,
+          "pushes": 0,
+          "games": 5,
+          "over_pct": 0.6
+        },
+        "venue": {
+          "venue": "home",
+          "record": "4-3",
+          "overs": 4,
+          "unders": 3,
+          "pushes": 0,
+          "games": 7,
+          "over_pct": 0.571
+        },
+        "streak": {
+          "type": "U",
+          "length": 1,
+          "display": "U1"
+        },
+        "avg_game_total": 44.267,
+        "avg_posted_total": 43.5
+      }
+    },
+    "away": {
+      "ats": {
+        "season": {
+          "record": "8-6-1",
+          "covered": 8,
+          "failed": 6,
+          "pushed": 1,
+          "games": 15,
+          "cover_pct": 0.571
+        },
+        "last5": {
+          "record": "2-2-1",
+          "covered": 2,
+          "failed": 2,
+          "pushed": 1,
+          "games": 5,
+          "cover_pct": 0.5
+        },
+        "venue": {
+          "venue": "away",
+          "record": "3-4-1",
+          "covered": 3,
+          "failed": 4,
+          "pushed": 1,
+          "games": 8,
+          "cover_pct": 0.429
+        },
+        "streak": {
+          "type": "W",
+          "length": 1,
+          "display": "W1"
+        },
+        "avg_cover_margin": 3.267,
+        "role": {
+          "role": "favorite",
+          "record": "6-4",
+          "covered": 6,
+          "failed": 4,
+          "pushed": 0,
+          "games": 10,
+          "cover_pct": 0.6
+        }
+      },
+      "over_under": {
+        "season": {
+          "record": "7-8",
+          "overs": 7,
+          "unders": 8,
+          "pushes": 0,
+          "games": 15,
+          "over_pct": 0.467
+        },
+        "last5": {
+          "record": "2-3",
+          "overs": 2,
+          "unders": 3,
+          "pushes": 0,
+          "games": 5,
+          "over_pct": 0.4
+        },
+        "venue": {
+          "venue": "away",
+          "record": "4-4",
+          "overs": 4,
+          "unders": 4,
+          "pushes": 0,
+          "games": 8,
+          "over_pct": 0.5
+        },
+        "streak": {
+          "type": "U",
+          "length": 1,
+          "display": "U1"
+        },
+        "avg_game_total": 40.4,
+        "avg_posted_total": 44.5
+      }
+    },
+    "angles": [
+      {
+        "team": "LAC",
+        "text": "LAC is 2-8 against the spread as an underdog this season",
+        "games": 11
+      },
+      {
+        "team": "LAC",
+        "text": "LAC is 0-7 against the spread at home this season",
+        "games": 7
+      },
+      {
+        "team": "LAC",
+        "text": "LAC has failed to cover 4 of its last 5 games",
+        "games": 5
+      }
+    ],
+    "note": "Historical records over small samples. They describe what has happened, not what will happen."
+  },
+  "chips": [
+    {
+      "kind": "situation",
+      "text": "Playoff push",
+      "team": null,
+      "weight": 3
+    },
+    {
+      "kind": "situation",
+      "text": "Divisional",
+      "team": null,
+      "weight": 4
+    },
+    {
+      "kind": "situation",
+      "text": "Rematch this season",
+      "team": null,
+      "weight": 4
+    },
+    {
+      "kind": "ats",
+      "text": "LAC 0-7 ATS at home",
+      "team": "LAC",
+      "weight": 6
+    },
+    {
+      "kind": "ats",
+      "text": "LAC 1-4 ATS last 5",
+      "team": "LAC",
+      "weight": 6
+    },
+    {
+      "kind": "weather",
+      "text": "Indoors",
+      "team": null,
+      "weight": 9
+    }
+  ]
+}
